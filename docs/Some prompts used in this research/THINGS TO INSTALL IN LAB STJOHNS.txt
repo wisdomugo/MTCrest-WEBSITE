@@ -1,0 +1,62 @@
+Windows 10 License (Activation)
+
+#??? - Drivers installation for computers
+
+*** canva desktop
+
+#??? - corel draw
+
+#??? - Antivirus
+
+#40k - CBT Software
+
+***SDKs for python, nodejs (javascript)
+
+***Moodle (Install on server, share a link for other computers to log into it). Ask Mr Progress if such softwares can be installed and controlled on / from the server?
+
+
+
+=============
+I asked gemini this - what best antivirus software to use for a school ict lab?
+
+The response it gave me below:
+
+For a school ICT lab, the best antivirus solutions prioritize centralized management, low system resource impact, and robust web filtering to block student access to harmful sites. Industry leaders for educational institutions include ESET Protect, Bitdefender GravityZone Business Security, and Microsoft Defender for Endpoint.
+
+These enterprise solutions are highly recommended for lab environments:
+ESET Protect: Widely considered a top choice for schools due to its highly customizable remote management console and minimal impact on older or lower-spec computers.
+
+Bitdefender GravityZone: Excels in machine learning and ransomware protection, and is highly praised for its efficiency and deep threat detection capabilities.
+
+Microsoft Defender for Endpoint: If your school uses Windows, this built-in solution offers a straightforward, centralized dashboard that eliminates the need for third-party installations if properly managed via Microsoft Intune.
+
+Why Standard Home Antivirus Fails in a LabHome editions (like standard Norton or McAfee) require individual management on every single machine. 
+Furthermore, most free or consumer antivirus licenses strictly prohibit their use in commercial or educational environments. 
+Using a centralized Business/Enterprise plan allows an administrator to push updates, run scans, and block USB drives from a single computer without walking to every student station.
+
+Best Practices for ICT LabsBeyond antivirus software, managing student computers effectively requires specific hardware and software strategies:
+
+Disable USB Ports: Many school viruses spread via infected flash drives. You can use Group Policy Objects (GPO) to prevent students from accessing USB storage.
+
+Use Deep Freeze/Restore Software: Utilities like Deep Freeze (by Faronics) or Horizon DataSys Rollback Rx take a snapshot of the PC. When a student messes up the settings or downloads a virus, a simple restart wipes the changes, restoring the computer to its pristine state.Could you tell me:How many computers are in the lab?
+
+Are the computers running Windows, macOS, or ChromeOS?
+
+Does your school have a budget for software, or are you looking for free/discounted options?
+
+I can help you narrow down the best solution based on your specific setup.
+
+Now I want to ask further, can I or must I use the two recommended centralized antivirus softwares ie ESET Protect and Bitdefender GravityZone at once? or I should choose just one?
+
+
+
+
+
+====================
+
+Greetings,
+I am setting up an ICT lab for a primary and secondary school in Nigeria here. The lab has 20 computers, with a network server, wireless network and internet facility. It is for it I am enquiring for a better, budget friendly antivirus and security software. I got to know about you from google search. I want to know what your price is like. I would also want to know if you have education or institutional quote that offers discounted pricing for schools, just like I saw said online. I will prefer it.
+Expecting your response promptly.
+Thank you.
+
+Goddy Maduakolam

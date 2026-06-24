@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mountain Crest Schools — Owerri's premier model school offering dual Nigerian and Cambridge IGCSE curriculum from Nursery to Senior Secondary." />
+  <title>Mountain Crest Schools — Homepage (Work in Progress)</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+  <!-- ── SVG clip-path definition for pathway ovals ────────────── -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <defs>
+      <clipPath id="organic-oval" clipPathUnits="objectBoundingBox">
+        <path d="
+          M 0.500,0.020
+          C 0.733,0.020  0.973,0.175  0.983,0.350
+          C 0.993,0.525  0.940,0.775  0.733,0.920
+          C 0.583,0.988  0.417,0.988  0.267,0.920
+          C 0.060,0.775  0.007,0.525  0.017,0.350
+          C 0.027,0.175  0.267,0.020  0.500,0.020
+          Z
+        "/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- ============================================================
+       SECTION 1 — NAVIGATION
+  ============================================================ -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <div class="container nav-inner">
+
+      <a href="/" class="nav-logo" aria-label="Mountain Crest Schools — Home">
+        <div class="nav-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+            <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+            <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Mountain Crest</span>
+          <span class="nav-logo-sub">Schools</span>
+        </div>
+      </a>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#hero"    class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="#"        class="nav-link">About</a></li>
+          <li><a href="academics.html" class="nav-link">Academics</a></li>
+          <li><a href="#pathway" class="nav-link">Our Schools</a></li>
+          <li><a href="#"        class="nav-link">Facilities</a></li>
+          <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+          <li><a href="#"        class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="admissions.html#apply" class="btn-nav-enrol u-pill u-pill--gold">Enrol Now</a>
+        <button class="nav-hamburger" id="nav-hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu"
+       role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="#hero"    class="mobile-nav-link" onclick="closeMenu()">Home</a></li>
+        <li><a href="#"        class="mobile-nav-link" onclick="closeMenu()">About</a></li>
+        <li><a href="academics.html" class="mobile-nav-link" onclick="closeMenu()">Academics</a></li>
+        <li><a href="#pathway" class="mobile-nav-link" onclick="closeMenu()">Our Schools</a></li>
+        <li><a href="#"        class="mobile-nav-link" onclick="closeMenu()">Facilities</a></li>
+        <li><a href="admissions.html" class="mobile-nav-link" onclick="closeMenu()">Admissions</a></li>
+        <li><a href="#"        class="mobile-nav-link" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="admissions.html#apply" class="mobile-enrol-btn" onclick="closeMenu()">Enrol Your Child Today</a>
+      <div class="mobile-contact-info">
+        Owerri, Imo State, Nigeria<br>
+        <a href="tel:+2348000000000">+234 800 000 0000</a> <!-- REPLACE -->
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 2 — HERO
+    ============================================================ -->
+    <section class="hero" id="hero" aria-label="Mountain Crest Schools — Hero">
+
+      <div class="hero-bg" role="img"
+           aria-label="Mountain Crest Schools campus — lush, modern grounds"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="container">
+          <div class="hero-inner u-frosted-panel u-frosted-panel--light">
+
+            <span class="hero-eyebrow">Owerri's Premier Model School</span>
+
+            <h1 class="hero-h1">
+              Shaping <em>Brilliant</em> Minds,<br>
+              Building Exceptional Lives
+            </h1>
+
+            <p class="hero-sub">
+              Mountain Crest Schools offers a dual-track education — Nigerian WAEC&nbsp;&amp;&nbsp;NECO
+              alongside the Cambridge IGCSE — delivered in a safe, inspiring campus environment
+              right here in Owerri, Imo State.
+            </p>
+
+            <div class="hero-divider" aria-hidden="true"></div>
+
+            <div class="hero-cta-row">
+              <a href="admissions.html#apply" class="btn-primary">
+                Enrol Your Child Today
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#pathway" class="btn-ghost">Explore Our School</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+
+      <div class="hero-stat-strip" aria-label="Key school statistics">
+        <div class="stat-strip-inner">
+          <div class="stat-pill">
+            <div class="stat-item">
+              <div class="stat-number">Est.&nbsp;2010<!-- REPLACE --></div>
+              <div class="stat-label">Years of Excellence</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">800<span style="font-size:0.65em;vertical-align:middle">+</span><!-- REPLACE --></div>
+              <div class="stat-label">Students Enrolled</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">95<span style="font-size:0.65em;vertical-align:middle">%+</span><!-- REPLACE --></div>
+              <div class="stat-label">Exam Pass Rate</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">60<span style="font-size:0.65em;vertical-align:middle">+</span><!-- REPLACE --></div>
+              <div class="stat-label">Qualified Educators</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         SECTION 3 — SCHOOL PATHWAY
+    ============================================================ -->
+    <section class="pathway" id="pathway" aria-label="School divisions">
+
+      <!-- Mountain contour texture -->
+      <div class="pathway-topo" aria-hidden="true">
+        <svg viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg"
+             preserveAspectRatio="xMidYMid slice">
+          <ellipse cx="400" cy="250" rx="55"  ry="38"  stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="108" ry="76"  stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="164" ry="116" stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="222" ry="158" stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="284" ry="202" stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="348" ry="248" stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="416" ry="296" stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="400" cy="250" rx="488" ry="346" stroke="#1A4B6E" stroke-width="1"   fill="none"/>
+          <ellipse cx="385" cy="238" rx="88"  ry="54"  stroke="#1A4B6E" stroke-width="0.6" fill="none" opacity="0.5"/>
+          <ellipse cx="415" cy="264" rx="142" ry="98"  stroke="#1A4B6E" stroke-width="0.6" fill="none" opacity="0.5"/>
+          <ellipse cx="392" cy="244" rx="204" ry="146" stroke="#1A4B6E" stroke-width="0.6" fill="none" opacity="0.5"/>
+          <ellipse cx="408" cy="258" rx="268" ry="194" stroke="#1A4B6E" stroke-width="0.6" fill="none" opacity="0.5"/>
+        </svg>
+      </div>
+
+      <div class="pathway-container">
+        <div class="pathway-strip" id="pathway-strip" role="list"
+             aria-label="School divisions — hover each card for grade details">
+
+          <!-- CARD 1 — EARLY YEARS -->
+          <article class="pathway-card reveal" role="listitem" tabindex="0"
+                   aria-label="Early Years, Nursery 1 to Kindergarten, ages 3 to 6"
+                   style="transition-delay:0s">
+            <div class="card-ring" aria-hidden="true"></div>
+            <div class="card-frame">
+              <div class="card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1544717305-2782549b5136?w=700&q=80')"
+                   role="img" aria-label="Young children in an Early Years classroom"></div>
+              <div class="card-overlay" aria-hidden="true"></div>
+              <div class="card-content">
+                <div class="card-frost u-frosted-panel">
+                  <div class="card-division">Early Years</div>
+                  <div class="card-age">Ages 3 – 6</div>
+                  <div class="card-reveal" aria-hidden="true">
+                    <div class="card-pip"></div>
+                    <div class="card-grades">Nursery 1 to Kindergarten</div>
+                    <a href="/early-years" class="card-cta">
+                      Learn More
+                      <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2 — PRIMARY SCHOOL -->
+          <article class="pathway-card reveal" role="listitem" tabindex="0"
+                   aria-label="Primary School, Grade 1 to Grade 6, ages 6 to 12"
+                   style="transition-delay:0.1s">
+            <div class="card-ring" aria-hidden="true"></div>
+            <div class="card-frame">
+              <div class="card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700&q=80')"
+                   role="img" aria-label="Primary school children in a bright classroom"></div>
+              <div class="card-overlay" aria-hidden="true"></div>
+              <div class="card-content">
+                <div class="card-frost u-frosted-panel">
+                  <div class="card-division">Primary School</div>
+                  <div class="card-age">Ages 6 – 12</div>
+                  <div class="card-reveal" aria-hidden="true">
+                    <div class="card-pip"></div>
+                    <div class="card-grades">Grade 1 to Grade 6</div>
+                    <a href="/primary-school" class="card-cta">
+                      Learn More
+                      <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3 — JUNIOR SECONDARY -->
+          <article class="pathway-card reveal" role="listitem" tabindex="0"
+                   aria-label="Junior Secondary, Grade 7 to Grade 9, ages 12 to 15"
+                   style="transition-delay:0.2s">
+            <div class="card-ring" aria-hidden="true"></div>
+            <div class="card-frame">
+              <div class="card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&q=80')"
+                   role="img" aria-label="Junior secondary students in a learning environment"></div>
+              <div class="card-overlay" aria-hidden="true"></div>
+              <div class="card-content">
+                <div class="card-frost u-frosted-panel">
+                  <div class="card-division">Junior Secondary</div>
+                  <div class="card-age">Ages 12 – 15</div>
+                  <div class="card-reveal" aria-hidden="true">
+                    <div class="card-pip"></div>
+                    <div class="card-grades">Grade 7 to Grade 9</div>
+                    <a href="/junior-secondary" class="card-cta">
+                      Learn More
+                      <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 4 — SENIOR SECONDARY -->
+          <article class="pathway-card reveal" role="listitem" tabindex="0"
+                   aria-label="Senior Secondary, Grade 10 to Grade 12, ages 15 to 18"
+                   style="transition-delay:0.3s">
+            <div class="card-ring" aria-hidden="true"></div>
+            <div class="card-frame">
+              <div class="card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700&q=80')"
+                   role="img" aria-label="Senior secondary students in focused academic study"></div>
+              <div class="card-overlay" aria-hidden="true"></div>
+              <div class="card-content">
+                <div class="card-frost u-frosted-panel">
+                  <div class="card-division">Senior Secondary</div>
+                  <div class="card-age">Ages 15 – 18</div>
+                  <div class="card-reveal" aria-hidden="true">
+                    <div class="card-pip"></div>
+                    <div class="card-grades">Grade 10 to Grade 12</div>
+                    <a href="/senior-secondary" class="card-cta">
+                      Learn More
+                      <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- end .pathway-strip -->
+
+        <!-- Mobile dot indicators -->
+        <div class="pathway-dots" id="pathway-dots" aria-hidden="true">
+          <div class="pathway-dot active"></div>
+          <div class="pathway-dot"></div>
+          <div class="pathway-dot"></div>
+          <div class="pathway-dot"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4 — ABOUT / WELCOME
+    ============================================================ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- ── Left column ───────────────────────────────────────── -->
+          <div class="about-left reveal">
+            <span class="about-eyebrow u-eyebrow">Our Story</span>
+            <h2 class="about-heading u-section-heading" id="about-heading">
+              A School Built on Purpose,<br>
+              Not Compromise
+            </h2>
+            <div class="about-gold-rule u-gold-rule"></div>
+            <div class="about-body">
+              <p>
+                Mountain Crest Schools was founded with a single conviction: that every child
+                deserves an education that challenges the mind and nurtures the character.
+                Located in the heart of Owerri, Imo State, we have grown into one of the
+                most trusted model schools in the South-East — built on academic rigour,
+                genuine care, and an unwavering belief in the potential of every student.
+              </p>
+              <p>
+                We offer both the Nigerian national curriculum (WAEC/NECO) and the
+                Cambridge International pathway simultaneously — giving every family the
+                flexibility to choose the future their child deserves. Our campus is a place
+                of small classes, qualified educators, and a community that holds each child
+                to the highest standard while never letting them feel alone in reaching it.
+                <!-- REPLACE with real school founding story when available -->
+              </p>
+            </div>
+            <a href="/about" class="about-link u-arrow-link u-arrow-link--underline" aria-label="Discover our full story">
+              Discover Our Story
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- ── Right column — Principal card ─────────────────────── -->
+          <div class="about-right reveal" style="transition-delay: 0.18s">
+            <div class="principal-card">
+
+              <!-- Principal photo -->
+              <div class="principal-photo-wrap" role="img"
+                   aria-label="Principal of Mountain Crest Schools — placeholder photo">
+                <div class="principal-photo"></div>
+                <!-- REPLACE ↑ background-image with real principal photo at launch -->
+              </div>
+
+              <!-- Quote body -->
+              <div class="principal-body">
+                <span class="principal-quote-mark" aria-hidden="true">"</span>
+                <blockquote class="principal-quote">
+                  "We don't just prepare students for examinations — we prepare them
+                  for life. Every child who walks through our gates carries with them
+                  the potential for something extraordinary."
+                </blockquote>
+                <div class="principal-divider"></div>
+                <div class="principal-name">
+                  Mrs. A. Okafor <!-- REPLACE with real principal name -->
+                </div>
+                <div class="principal-title">
+                  Founder &amp; Principal, Mountain Crest Schools
+                  <!-- REPLACE with real title -->
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5 — ACADEMICS OVERVIEW (zigzag layout)
+    ============================================================ -->
+    <section class="academics" id="academics" aria-labelledby="academics-heading">
+      <div class="container">
+
+        <!-- Section header -->
+        <div class="academics-header u-header-block reveal">
+          <span class="academics-eyebrow u-eyebrow">What We Offer</span>
+          <h2 class="academics-heading u-section-heading" id="academics-heading">
+            Two Curricula.<br>One Exceptional Education.
+          </h2>
+          <p class="academics-sub">
+            Every Mountain Crest student follows both the Nigerian national curriculum
+            and the Cambridge International pathway simultaneously — building knowledge,
+            skills, and credentials to succeed anywhere in the world.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Full-width zigzag items — no container padding so photos bleed edge -->
+      <div class="academics-list">
+
+        <!-- ITEM 1 — Photo LEFT, Text RIGHT -->
+        <article class="ac-item reveal" style="transition-delay:0s"
+                 aria-label="Nigerian National Curriculum">
+
+          <div class="ac-photo">
+            <div class="ac-photo-img"
+                 style="background-image:url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80')"
+                 role="img" aria-label="Students engaged with the Nigerian curriculum"></div>
+            <div class="ac-number" aria-hidden="true">01</div>
+            <!-- Icon badge sits on the photo/text boundary -->
+            <div class="ac-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="ac-body">
+            <span class="ac-tag">Nigerian Curriculum</span>
+            <h3 class="ac-title">WAEC &amp; NECO Pathway</h3>
+            <div class="ac-gold-rule u-gold-rule"></div>
+            <p class="ac-desc">
+              Rigorous preparation for WAEC and NECO examinations, taught by experienced
+              educators aligned with the NERDC framework. From Primary 1 through Senior
+              Secondary Grade 12, our Nigerian curriculum strand ensures every student
+              is thoroughly prepared for national qualifications and university entry.
+            </p>
+            <a href="/academics/nigerian-curriculum" class="ac-link u-arrow-link u-arrow-link--underline">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- ITEM 2 — Photo RIGHT, Text LEFT -->
+        <article class="ac-item ac-item--reverse reveal" style="transition-delay:0.05s"
+                 aria-label="Cambridge International Curriculum">
+
+          <div class="ac-photo">
+            <div class="ac-photo-img"
+                 style="background-image:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900&q=80')"
+                 role="img" aria-label="Students in a Cambridge academic environment"></div>
+            <div class="ac-number" aria-hidden="true">02</div>
+            <div class="ac-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="ac-body">
+            <span class="ac-tag">Cambridge International</span>
+            <h3 class="ac-title">Cambridge IGCSE Pathway</h3>
+            <div class="ac-gold-rule u-gold-rule"></div>
+            <p class="ac-desc">
+              An internationally recognised British curriculum opening doors to universities
+              worldwide. We deliver the full Cambridge pathway — from Cambridge Primary and
+              Lower Secondary through to Cambridge Upper Secondary IGCSE — running
+              simultaneously alongside the Nigerian track.
+            </p>
+            <a href="/academics/cambridge-igcse" class="ac-link u-arrow-link u-arrow-link--underline">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- ITEM 3 — Photo LEFT, Text RIGHT -->
+        <article class="ac-item reveal" style="transition-delay:0.1s"
+                 aria-label="STEM and Innovation">
+
+          <div class="ac-photo">
+            <div class="ac-photo-img"
+                 style="background-image:url('https://images.unsplash.com/photo-1532094349884-543559b5d7e7?w=900&q=80')"
+                 role="img" aria-label="Students in a science and technology lab"></div>
+            <div class="ac-number" aria-hidden="true">03</div>
+            <div class="ac-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6M9 3v8L5.5 17A2 2 0 0 0 7.3 20h9.4a2 2 0 0 0 1.8-3L15 11V3"/>
+                <path d="M6.5 16h11"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="ac-body">
+            <span class="ac-tag">Science &amp; Technology</span>
+            <h3 class="ac-title">STEM &amp; Innovation</h3>
+            <div class="ac-gold-rule u-gold-rule"></div>
+            <p class="ac-desc">
+              Fully equipped science laboratories and a dedicated ICT centre bring
+              hands-on STEM learning to every level. From Primary exploration to Senior
+              Secondary research projects, our students develop the analytical thinking
+              and practical skills demanded by a technology-driven world.
+            </p>
+            <a href="/academics/stem" class="ac-link u-arrow-link u-arrow-link--underline">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+        </article>
+
+        <!-- ITEM 4 — Photo RIGHT, Text LEFT -->
+        <article class="ac-item ac-item--reverse reveal" style="transition-delay:0.15s"
+                 aria-label="Arts, Sports and Co-curricular programmes">
+
+          <div class="ac-photo">
+            <div class="ac-photo-img"
+                 style="background-image:url('https://images.unsplash.com/photo-1526676317768-d9b14f15615a?w=900&q=80')"
+                 role="img" aria-label="Students in arts and sports activities"></div>
+            <div class="ac-number" aria-hidden="true">04</div>
+            <div class="ac-icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="ac-body">
+            <span class="ac-tag">Holistic Development</span>
+            <h3 class="ac-title">Arts, Sports &amp; Co-curricular</h3>
+            <div class="ac-gold-rule u-gold-rule"></div>
+            <p class="ac-desc">
+              Music, visual arts, sports excellence and leadership programmes that develop
+              the whole child. At Mountain Crest, co-curricular activity is not optional
+              enrichment — it is a core part of our promise to nurture character,
+              creativity and resilience alongside every academic achievement.
+            </p>
+            <a href="/academics/co-curricular" class="ac-link u-arrow-link u-arrow-link--underline">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+        </article>
+
+      </div><!-- end .academics-list -->
+    </section>
+
+    <!-- ============================================================
+         SECTION 6 — FACILITIES SHOWCASE
+    ============================================================ -->
+    <section class="facilities" id="facilities" aria-labelledby="facilities-heading">
+      <div class="container">
+
+        <!-- Header -->
+        <div class="facilities-header u-header-block reveal">
+          <span class="facilities-eyebrow u-eyebrow">Our Campus</span>
+          <h2 class="facilities-heading u-section-heading" id="facilities-heading">
+            Purpose-Built Spaces<br>for Every Aspiration
+          </h2>
+        </div>
+
+        <!-- Tab switcher — 6 categories -->
+        <div class="facilities-tabs" role="tablist" aria-label="Facility categories">
+          <button class="fac-tab active" role="tab" aria-selected="true"
+                  data-group="0">Classrooms</button>
+          <button class="fac-tab" role="tab" aria-selected="false"
+                  data-group="1">Science &amp; Tech Labs</button>
+          <button class="fac-tab" role="tab" aria-selected="false"
+                  data-group="2">Sports Complex</button>
+          <button class="fac-tab" role="tab" aria-selected="false"
+                  data-group="3">Library</button>
+          <button class="fac-tab" role="tab" aria-selected="false"
+                  data-group="4">ICT Centre</button>
+          <button class="fac-tab" role="tab" aria-selected="false"
+                  data-group="5">Arts &amp; Music Studio</button>
+        </div>
+
+        <!-- Image panel -->
+        <div class="facilities-panel reveal" id="fac-panel">
+
+          <!-- ── GROUP 0 — Classrooms ─────────────────────────── -->
+          <div class="fac-group active" data-label="Learning Environments"
+               data-title="Modern Classrooms"
+               data-desc="Bright, well-equipped classrooms with small class sizes — every student receives the individual attention they deserve.">
+            <div class="fac-track">
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&q=80')"></div>
+            </div>
+          </div>
+
+          <!-- ── GROUP 1 — Science & Tech Labs ───────────────── -->
+          <div class="fac-group" data-label="Science &amp; Technology"
+               data-title="Fully Equipped Laboratories"
+               data-desc="State-of-the-art science and technology labs give students hands-on experience from Primary through to Senior Secondary level.">
+            <div class="fac-track">
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1532094349884-543559b5d7e7?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1554475900-0a0350e3fc7b?w=1200&q=80')"></div>
+            </div>
+          </div>
+
+          <!-- ── GROUP 2 — Sports Complex ────────────────────── -->
+          <div class="fac-group" data-label="Sports &amp; Athletics"
+               data-title="Sports Complex &amp; Fields"
+               data-desc="Our sports complex includes a full athletics field, courts, and training facilities that develop fitness, teamwork and competitive spirit.">
+            <div class="fac-track">
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1526676317768-d9b14f15615a?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1471295253337-3ceaaedca402?w=1200&q=80')"></div>
+            </div>
+          </div>
+
+          <!-- ── GROUP 3 — Library ────────────────────────────── -->
+          <div class="fac-group" data-label="Knowledge &amp; Research"
+               data-title="The Mountain Crest Library"
+               data-desc="A quiet, well-stocked library curated for both Nigerian and Cambridge syllabi — a sanctuary for reading, research and independent study.">
+            <div class="fac-track">
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&q=80')"></div>
+            </div>
+          </div>
+
+          <!-- ── GROUP 4 — ICT Centre ─────────────────────────── -->
+          <div class="fac-group" data-label="Technology"
+               data-title="ICT &amp; Computer Centre"
+               data-desc="A dedicated computer centre with high-speed internet access, equipping students with the digital skills demanded by modern universities and careers.">
+            <div class="fac-track">
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?w=1200&q=80')"></div>
+            </div>
+          </div>
+
+          <!-- ── GROUP 5 — Arts & Music Studio ───────────────── -->
+          <div class="fac-group" data-label="Creative Arts"
+               data-title="Arts &amp; Music Studio"
+               data-desc="Dedicated studios for visual art, music and performance — spaces where creativity is taken as seriously as any core academic subject.">
+            <div class="fac-track">
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200&q=80')"></div>
+              <div class="fac-slide" style="background-image:url('https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=1200&q=80')"></div>
+            </div>
+          </div>
+
+          <!-- Prev / Next arrows -->
+          <button class="fac-arrow fac-arrow-prev" id="fac-prev" aria-label="Previous image">
+            <svg viewBox="0 0 18 18" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 4L6 9l5 5"/>
+            </svg>
+          </button>
+          <button class="fac-arrow fac-arrow-next" id="fac-next" aria-label="Next image">
+            <svg viewBox="0 0 18 18" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 4l5 5-5 5"/>
+            </svg>
+          </button>
+
+          <!-- Slide dot indicators -->
+          <div class="fac-slide-dots" id="fac-dots" aria-hidden="true"></div>
+
+          <!-- Image counter badge -->
+          <div class="fac-counter" id="fac-counter" aria-live="polite">1 / 3</div>
+
+          <!-- Caption overlay -->
+          <div class="facilities-caption" id="fac-caption">
+            <span class="caption-label" id="cap-label">Learning Environments</span>
+            <div class="caption-title" id="cap-title">Modern Classrooms</div>
+            <p class="caption-desc" id="cap-desc">
+              Bright, well-equipped classrooms with small class sizes — every student
+              receives the individual attention they deserve.
+            </p>
+          </div>
+
+        </div><!-- end .facilities-panel -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7 — KEY STATISTICS / COUNTER
+    ============================================================ -->
+    <section class="stats" id="stats" aria-label="Mountain Crest Schools — Key statistics">
+      <div class="container stats-inner">
+
+        <span class="stats-eyebrow u-eyebrow u-eyebrow--muted reveal">Mountain Crest in Numbers</span>
+
+        <div class="stats-grid">
+
+          <!-- STAT 1 — Year founded -->
+          <div class="stat-card reveal" style="transition-delay:0s">
+            <div class="stat-card-number"
+                 data-target="2010"
+                 data-suffix=""
+                 data-prefix="Est. "
+                 data-mode="year"
+                 aria-label="Established 2010">
+              Est. 2010
+            </div>
+            <!-- REPLACE year above with real founding year -->
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Years of Excellence</div>
+            <div class="stat-card-desc">Serving Owerri families since founding</div>
+          </div>
+
+          <!-- STAT 2 — Students enrolled -->
+          <div class="stat-card reveal" style="transition-delay:0.1s">
+            <div class="stat-card-number"
+                 data-target="800"
+                 data-suffix="+"
+                 data-mode="countup"
+                 aria-label="800 or more students enrolled">
+              0
+            </div>
+            <!-- REPLACE 800 above with real student count -->
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Students Enrolled</div>
+            <div class="stat-card-desc">Across all divisions on campus</div>
+          </div>
+
+          <!-- STAT 3 — Exam pass rate -->
+          <div class="stat-card reveal" style="transition-delay:0.2s">
+            <div class="stat-card-number"
+                 data-target="95"
+                 data-suffix="%"
+                 data-mode="countup"
+                 aria-label="95 percent exam pass rate">
+              0
+            </div>
+            <!-- REPLACE 95 above with real pass rate -->
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Exam Pass Rate</div>
+            <div class="stat-card-desc">WAEC, NECO &amp; Cambridge IGCSE combined</div>
+          </div>
+
+          <!-- STAT 4 — Teaching staff -->
+          <div class="stat-card reveal" style="transition-delay:0.3s">
+            <div class="stat-card-number"
+                 data-target="60"
+                 data-suffix="+"
+                 data-mode="countup"
+                 aria-label="60 or more qualified educators">
+              0
+            </div>
+            <!-- REPLACE 60 above with real staff count -->
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Qualified Educators</div>
+            <div class="stat-card-desc">Experienced, certified teaching staff</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8 — TESTIMONIALS
+    ============================================================ -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+
+        <!-- Header -->
+        <div class="testimonials-header u-header-block reveal">
+          <span class="testimonials-eyebrow u-eyebrow">What Parents Say</span>
+          <h2 class="testimonials-heading u-section-heading" id="testimonials-heading">
+            Trusted by Families Across Nigeria
+          </h2>
+        </div>
+
+        <!-- Carousel -->
+        <div class="testimonials-carousel reveal" style="transition-delay:0.1s">
+          <div class="testimonials-track-wrap">
+            <div class="testimonials-track" id="testi-track">
+
+              <!-- SLIDE 1 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars" aria-label="5 stars">
+                    <!-- 5 star icons -->
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                  </div>
+                  <p class="testimonial-quote">
+                    "Mountain Crest has exceeded every expectation we had as parents.
+                    Our daughter moved from struggling academically to top of her class
+                    in less than a year. The teachers here genuinely care."
+                  </p>
+                  <div class="testimonial-divider"></div>
+                  <div class="testimonial-avatar" aria-hidden="true">AO</div>
+                  <!-- REPLACE with real parent photo -->
+                  <div class="testimonial-name">Mrs. Adaeze Okonkwo</div>
+                  <div class="testimonial-meta">Parent · JSS 2 · Owerri</div>
+                  <!-- REPLACE with real testimonial -->
+                </div>
+              </div>
+
+              <!-- SLIDE 2 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars" aria-label="5 stars">
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                  </div>
+                  <p class="testimonial-quote">
+                    "What sets Mountain Crest apart is the dual-curriculum approach.
+                    My son is now fully prepared for both Nigerian university entry
+                    and international opportunities — something no other school in
+                    Owerri was offering us."
+                  </p>
+                  <div class="testimonial-divider"></div>
+                  <div class="testimonial-avatar" aria-hidden="true">CE</div>
+                  <div class="testimonial-name">Mr. Chukwuemeka Eze</div>
+                  <div class="testimonial-meta">Parent · SSS 1 · Port Harcourt</div>
+                  <!-- REPLACE with real testimonial -->
+                </div>
+              </div>
+
+              <!-- SLIDE 3 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars" aria-label="5 stars">
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                  </div>
+                  <p class="testimonial-quote">
+                    "The boarding facility gives me total peace of mind. My children
+                    are safe, well-fed, and supervised — and their academic results
+                    speak for themselves every term. I recommend Mountain Crest to
+                    every parent I know."
+                  </p>
+                  <div class="testimonial-divider"></div>
+                  <div class="testimonial-avatar" aria-hidden="true">NI</div>
+                  <div class="testimonial-name">Dr. Ngozi Ihejirika</div>
+                  <div class="testimonial-meta">Parent · Primary 5 &amp; JSS 1 · Abuja</div>
+                  <!-- REPLACE with real testimonial -->
+                </div>
+              </div>
+
+              <!-- SLIDE 4 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars" aria-label="5 stars">
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                  </div>
+                  <p class="testimonial-quote">
+                    "From Nursery to now Grade 6, this school has shaped our son's
+                    character as much as his intellect. He is confident, curious,
+                    and kind — that does not happen by accident."
+                  </p>
+                  <div class="testimonial-divider"></div>
+                  <div class="testimonial-avatar" aria-hidden="true">UA</div>
+                  <div class="testimonial-name">Mr. Uche Amadi</div>
+                  <div class="testimonial-meta">Parent · Grade 6 · Owerri</div>
+                  <!-- REPLACE with real testimonial -->
+                </div>
+              </div>
+
+              <!-- SLIDE 5 -->
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <div class="testimonial-stars" aria-label="5 stars">
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                    <svg viewBox="0 0 16 16"><polygon points="8,1 10,6 15,6 11,9 13,14 8,11 3,14 5,9 1,6 6,6"/></svg>
+                  </div>
+                  <p class="testimonial-quote">
+                    "The STEM facilities here are genuinely impressive for a school
+                    in Owerri. My daughter built her first circuit board in Grade 4.
+                    Mountain Crest is preparing children for the real world."
+                  </p>
+                  <div class="testimonial-divider"></div>
+                  <div class="testimonial-avatar" aria-hidden="true">BO</div>
+                  <div class="testimonial-name">Engr. Blessing Obi</div>
+                  <div class="testimonial-meta">Parent · Grade 4 · Owerri</div>
+                  <!-- REPLACE with real testimonial -->
+                </div>
+              </div>
+
+            </div><!-- end .testimonials-track -->
+          </div>
+
+          <!-- Navigation -->
+          <div class="testimonials-nav">
+            <button class="testimonials-arrow" id="testi-prev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 4L6 8l4 4"/>
+              </svg>
+            </button>
+
+            <div class="testimonials-dots" id="testi-dots" aria-label="Testimonial navigation">
+              <button class="testimonials-dot active" data-idx="0" aria-label="Testimonial 1"></button>
+              <button class="testimonials-dot" data-idx="1" aria-label="Testimonial 2"></button>
+              <button class="testimonials-dot" data-idx="2" aria-label="Testimonial 3"></button>
+              <button class="testimonials-dot" data-idx="3" aria-label="Testimonial 4"></button>
+              <button class="testimonials-dot" data-idx="4" aria-label="Testimonial 5"></button>
+            </div>
+
+            <button class="testimonials-arrow" id="testi-next" aria-label="Next testimonial">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 4l4 4-4 4"/>
+              </svg>
+            </button>
+          </div>
+
+        </div><!-- end .testimonials-carousel -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9 — NEWS & EVENTS
+    ============================================================ -->
+    <section class="news" id="news" aria-labelledby="news-heading">
+      <div class="container">
+
+        <!-- Header row -->
+        <div class="news-header reveal">
+          <div class="news-header-left">
+            <span class="news-eyebrow u-eyebrow">Latest from School</span>
+            <h2 class="news-heading u-section-heading" id="news-heading">News &amp; Events</h2>
+          </div>
+          <a href="/news" class="news-view-all u-arrow-link" aria-label="View all news and events">
+            View All
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- 3-column news grid -->
+        <div class="news-grid">
+
+          <!-- CARD 1 -->
+          <article class="news-card reveal" style="transition-delay:0s"
+                   aria-label="News article 1">
+            <div class="news-card-img">
+              <div class="news-card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700&q=80')"
+                   role="img" aria-label="Students receiving awards at graduation ceremony"></div>
+              <span class="news-date-badge u-pill u-pill--gold">15 Jun 2026</span>
+              <!-- REPLACE date and photo at launch -->
+              <span class="news-category-badge u-pill u-pill--frosted-dark">Achievement</span>
+            </div>
+            <div class="news-card-body">
+              <h3 class="news-card-title">
+                Mountain Crest Students Achieve Record WAEC Results in 2025/2026 Session
+              </h3>
+              <p class="news-card-excerpt">
+                This year's Senior Secondary graduating class recorded the school's highest
+                ever WAEC pass rate, with 14 students earning distinctions across five or
+                more subjects — a milestone that reflects years of dedicated teaching.
+              </p>
+              <div class="news-card-rule"></div>
+              <a href="/news/waec-results-2026" class="news-card-link u-arrow-link">
+                Read More
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="news-card reveal" style="transition-delay:0.1s"
+                   aria-label="News article 2">
+            <div class="news-card-img">
+              <div class="news-card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=700&q=80')"
+                   role="img" aria-label="New school laboratory being opened"></div>
+              <span class="news-date-badge u-pill u-pill--gold">2 Jun 2026</span>
+              <span class="news-category-badge u-pill u-pill--frosted-dark">Campus</span>
+            </div>
+            <div class="news-card-body">
+              <h3 class="news-card-title">
+                New STEM Innovation Lab Officially Opens for Junior and Senior Students
+              </h3>
+              <p class="news-card-excerpt">
+                Mountain Crest Schools unveiled its brand-new STEM Innovation Laboratory
+                this term, featuring robotics stations, 3D printing equipment, and a
+                dedicated coding workspace for students from Grade 7 upwards.
+              </p>
+              <div class="news-card-rule"></div>
+              <a href="/news/stem-lab-opening" class="news-card-link u-arrow-link">
+                Read More
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="news-card reveal" style="transition-delay:0.2s"
+                   aria-label="News article 3">
+            <div class="news-card-img">
+              <div class="news-card-photo"
+                   style="background-image:url('https://images.unsplash.com/photo-1491841573634-28140fc7ced7?w=700&q=80')"
+                   role="img" aria-label="Students performing on stage at a school event"></div>
+              <span class="news-date-badge u-pill u-pill--gold">20 May 2026</span>
+              <span class="news-category-badge u-pill u-pill--frosted-dark">Events</span>
+            </div>
+            <div class="news-card-body">
+              <h3 class="news-card-title">
+                Annual Cultural Arts Festival Draws Over 500 Guests to School Campus
+              </h3>
+              <p class="news-card-excerpt">
+                The Mountain Crest Annual Cultural Arts Festival returned this May with
+                performances spanning music, drama, visual arts and spoken word — drawing
+                parents and guests from across Owerri and beyond for an evening to remember.
+              </p>
+              <div class="news-card-rule"></div>
+              <a href="/news/arts-festival-2026" class="news-card-link u-arrow-link">
+                Read More
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div><!-- end .news-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 10 — ADMISSIONS CTA BANNER
+    ============================================================ -->
+    <section class="admissions-cta" id="admissions"
+             aria-labelledby="admissions-cta-heading">
+      <div class="container">
+        <div class="admissions-cta-inner reveal">
+
+          <span class="admissions-cta-eyebrow u-eyebrow u-eyebrow--muted">Join Our Community</span>
+
+          <h2 class="admissions-cta-heading u-section-heading u-section-heading--on-dark" id="admissions-cta-heading">
+            Begin Your Child's Journey<br>at Mountain Crest
+          </h2>
+
+          <div class="admissions-cta-rule u-gold-rule" aria-hidden="true"></div>
+
+          <p class="admissions-cta-body">
+            Admissions are open for the 2025/2026 academic session.
+            Spaces across all divisions are limited — secure your child's
+            place today and give them the foundation they deserve.
+            <!-- REPLACE session year when updated -->
+          </p>
+
+          <div class="admissions-cta-buttons">
+            <a href="admissions.html#apply" class="btn-cta-primary">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor"
+                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="admissions.html#process" class="btn-cta-ghost">
+              Book a School Tour
+            </a>
+          </div>
+
+          <p class="admissions-cta-note">
+            Have questions first?
+            <a href="/contact">Contact our Admissions team</a>
+            — we're happy to help.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+  </main><!-- end main -->
+
+  <!-- ============================================================
+       SECTION 11 — FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- ── Column 1 — Brand ──────────────────────────────────── -->
+        <div class="footer-col">
+          <div class="footer-brand-logo">
+            <div class="footer-logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+                <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+                <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="footer-logo-text">
+              <span class="footer-logo-name">Mountain Crest</span>
+              <span class="footer-logo-sub">Schools</span>
+            </div>
+          </div>
+
+          <p class="footer-tagline">"Excellence in Education, Character in Life"</p>
+
+          <p class="footer-mission">
+            A model primary and secondary school in Owerri, Imo State, delivering
+            dual Nigerian and Cambridge International education since 2010.
+            <!-- REPLACE founding year if different -->
+          </p>
+
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="footer-social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5 3.66 9.13 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.45 2.91h-2.33V22c4.78-.81 8.44-4.94 8.44-9.94Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C18.4 5.2 12 5.2 12 5.2s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7Z"/>
+                <path d="M10 9.6v4.8l4.2-2.4Z" fill="#1A4B6E" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter / X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.5 3h3l-6.6 7.6L21.5 21h-5.8l-4.5-6-5.2 6H2.9l7.1-8.1L2.2 3h5.9l4.1 5.5L17.5 3Zm-2 16h1.7L8.6 5h-1.8l8.7 14Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18.1H5.7V9.7h2.6v8.4ZM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.1 9.5h-2.6v-4.1c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v4h-2.6s.1-6.8 0-7.5h2.6v1.1c.3-.5 1-1.3 2.3-1.3 1.7 0 3 1.1 3 3.4v4.3Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Column 2 — Quick Links ────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Quick Links</h3>
+          <nav aria-label="Footer navigation">
+            <div class="footer-links">
+              <a href="#hero" class="footer-link">Home</a>
+              <a href="#about" class="footer-link">About Us</a>
+              <a href="#academics" class="footer-link">Academics</a>
+              <a href="#pathway" class="footer-link">Our Schools</a>
+              <a href="#facilities" class="footer-link">Facilities</a>
+              <a href="#news" class="footer-link">News &amp; Events</a>
+              <a href="admissions.html" class="footer-link">Admissions</a>
+            </div>
+          </nav>
+        </div>
+
+        <!-- ── Column 3 — Contact ────────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Get in Touch</h3>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>
+              Mountain Crest Schools<br>
+              [Street Address], Owerri,<br>
+              Imo State, Nigeria
+              <!-- REPLACE with real street address -->
+            </span>
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+            </svg>
+            <a href="tel:+2348000000000">+234 800 000 0000</a>
+            <!-- REPLACE with real phone number -->
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16v16H4z" opacity="0"/>
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M22 6 12 13 2 6"/>
+            </svg>
+            <a href="mailto:info@mountaincrestschools.ng">info@mountaincrestschools.ng</a>
+            <!-- REPLACE with real email address -->
+          </div>
+
+          <a href="https://maps.google.com" class="footer-map-link" target="_blank" rel="noopener">
+            View on Google Maps
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- ── Column 4 — Newsletter ─────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Stay Informed</h3>
+          <p class="footer-newsletter-text">
+            Get the latest news, events and admissions updates delivered
+            straight to your inbox.
+          </p>
+
+          <form class="footer-newsletter-form" id="newsletter-form" aria-label="Newsletter signup">
+            <input
+              type="email"
+              class="footer-newsletter-input"
+              id="newsletter-email"
+              placeholder="Your email address"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+          </form>
+
+          <div class="footer-newsletter-success" id="newsletter-success">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Thank you — you're subscribed!</span>
+          </div>
+
+          <p class="footer-newsletter-note">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
+        </div>
+
+      </div><!-- end .footer-grid -->
+    </div>
+
+    <!-- ── Bottom bar ────────────────────────────────────────────── -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">
+          © 2026 Mountain Crest Schools. All rights reserved.
+        </p>
+        <div class="footer-legal-links">
+          <a href="/privacy" class="footer-legal-link">Privacy Policy</a>
+          <a href="/terms" class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+ <script type="text/javascript" src="index.js"></script>
+
+</body>
+</html>

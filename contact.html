@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Mountain Crest Schools — Reach our admissions team, general office, or visit our campus in Owerri, Imo State, Nigeria." />
+  <title>Contact Us — Mountain Crest Schools</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       SECTION 1 — NAVIGATION (Bucket A — verbatim from index.html)
+  ============================================================ -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="nav-logo" aria-label="Mountain Crest Schools — Home">
+        <div class="nav-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+            <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+            <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Mountain Crest</span>
+          <span class="nav-logo-sub">Schools</span>
+        </div>
+      </a>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html"       class="nav-link">Home</a></li>
+          <li><a href="about.html"       class="nav-link">About</a></li>
+          <li><a href="academics.html"   class="nav-link">Academics</a></li>
+          <li><a href="admissions.html"  class="nav-link">Admissions</a></li>
+          <li><a href="facilities.html"  class="nav-link">Facilities</a></li>
+          <li><a href="news-events.html" class="nav-link">News &amp; Events</a></li>
+          <li><a href="contact.html"     class="nav-link active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="admissions.html" class="btn-nav-enrol u-pill u-pill--gold">Enrol Now</a>
+        <button class="nav-hamburger" id="nav-hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu"
+       role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html"      class="mobile-nav-link" onclick="closeMenu()">Home</a></li>
+        <li><a href="about.html"      class="mobile-nav-link" onclick="closeMenu()">About</a></li>
+        <li><a href="academics.html"  class="mobile-nav-link" onclick="closeMenu()">Academics</a></li>
+        <li><a href="admissions.html" class="mobile-nav-link" onclick="closeMenu()">Admissions</a></li>
+        <li><a href="facilities.html" class="mobile-nav-link" onclick="closeMenu()">Facilities</a></li>
+        <li><a href="news-events.html" class="mobile-nav-link" onclick="closeMenu()">News &amp; Events</a></li>
+        <li><a href="contact.html"    class="mobile-nav-link" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="admissions.html" class="mobile-enrol-btn" onclick="closeMenu()">Enrol Your Child Today</a>
+      <div class="mobile-contact-info">
+        Owerri, Imo State, Nigeria<br>
+        <a href="tel:+2348000000000">+234 800 000 0000</a><!-- [REPLACE — real phone number] -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       SECTION 2 — PAGE HERO (Bucket B — reuses fac-hero / ne-hero
+       full-bleed dark banner pattern established in Facilities +
+       News & Events. Compact height — contact hero should not
+       compete for attention with the form below.)
+  ============================================================ -->
+  <section class="ct-hero" aria-label="Contact page hero">
+    <!-- [REPLACE] ct-hero-bg background-image in styles.css with a real
+         Mountain Crest campus exterior welcoming photograph -->
+    <div class="ct-hero-bg" aria-hidden="true"></div>
+    <div class="ct-hero-overlay" aria-hidden="true"></div>
+
+    <div class="ct-hero-content">
+      <div class="container">
+        <nav class="ct-hero-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <span class="current" aria-current="page">Contact Us</span>
+        </nav>
+
+        <h1 class="ct-hero-h1">Let's Start a<br><em>Conversation</em></h1>
+        <p class="ct-hero-sub">
+          Whether you're considering enrolling your child, have a question
+          about our programmes, or simply want to visit — our team is here
+          and glad to help.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 3 — QUICK CONTACT CARDS (Bucket C — new)
+       Three cards: General Enquiries · Admissions · Visit Us
+       Off-white background. Fastest path to a phone/email/map.
+  ============================================================ -->
+  <section class="ct-cards-section" aria-label="Quick contact options">
+    <div class="container">
+      <div class="ct-cards-grid">
+
+        <!-- Card 1 — General Enquiries -->
+        <div class="ct-card reveal">
+          <div class="ct-card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M22 6 12 13 2 6"/>
+            </svg>
+          </div>
+          <span class="u-eyebrow">General Enquiries</span>
+          <h2 class="ct-card-heading">Get in Touch</h2>
+          <ul class="ct-card-details">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" class="ct-detail-icon">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+              <a href="tel:+2348000000000">+234 800 000 0000</a><!-- [REPLACE — main phone] -->
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" class="ct-detail-icon">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 6 12 13 2 6"/>
+              </svg>
+              <a href="mailto:info@mountaincrestschools.ng">info@mountaincrestschools.ng</a><!-- [REPLACE — main email] -->
+            </li>
+          </ul>
+          <a href="#contact-form" class="u-arrow-link ct-card-cta">
+            Send a Message
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Card 2 — Admissions -->
+        <div class="ct-card ct-card--featured reveal">
+          <div class="ct-card-icon-wrap ct-card-icon-wrap--gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5-10-5Z"/>
+              <path d="M6 12v5c3.33 2 8.67 2 12 0v-5"/>
+            </svg>
+          </div>
+          <span class="u-eyebrow">Admissions Office</span>
+          <h2 class="ct-card-heading">Enrol Your Child</h2>
+          <ul class="ct-card-details">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" class="ct-detail-icon">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+              <a href="tel:+2348000000001">+234 800 000 0001</a><!-- [REPLACE — admissions direct line] -->
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" class="ct-detail-icon">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 6 12 13 2 6"/>
+              </svg>
+              <a href="mailto:admissions@mountaincrestschools.ng">admissions@mountaincrestschools.ng</a><!-- [REPLACE] -->
+            </li>
+          </ul>
+          <a href="admissions.html" class="u-arrow-link ct-card-cta">
+            View Admissions Process
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Card 3 — Visit Us -->
+        <div class="ct-card reveal">
+          <div class="ct-card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <span class="u-eyebrow">Visit Our Campus</span>
+          <h2 class="ct-card-heading">Come See Us</h2>
+          <ul class="ct-card-details">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" class="ct-detail-icon">
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <!-- [REPLACE — full campus address, Owerri, Imo State] -->
+              <span>[Street Address], Owerri,<br>Imo State, Nigeria</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                   aria-hidden="true" class="ct-detail-icon">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+              <span>Mon – Fri: 8:00 AM – 4:00 PM</span><!-- [REPLACE hours] -->
+            </li>
+          </ul>
+          <a href="https://maps.google.com/?q=Mountain+Crest+Schools+Owerri"
+             class="u-arrow-link ct-card-cta"
+             target="_blank" rel="noopener noreferrer"><!-- [REPLACE — real Maps URL] -->
+            Get Directions
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 4 — CONTACT FORM + MAP (Bucket C — new)
+       60 / 40 two-column layout on desktop; stacked on mobile.
+       Form is left column, map + address info is right column.
+  ============================================================ -->
+  <section class="ct-form-section" id="contact-form" aria-label="Contact form and campus map">
+    <div class="container ct-form-container">
+
+      <!-- ── Left — Enquiry Form ─────────────────────────────────── -->
+      <div class="ct-form-col">
+
+        <span class="u-eyebrow">Send Us a Message</span>
+        <h2 class="u-section-heading ct-form-heading">We're Here to Help</h2>
+        <div class="u-gold-rule" style="margin: 16px 0 20px;"></div>
+        <p class="ct-form-subtext">
+          We aim to respond to all enquiries within one working day.
+          For urgent matters, please call our office directly.
+        </p>
+
+        <!-- Success state (hidden until form submits) -->
+        <div class="ct-form-success" id="ct-form-success" hidden role="alert" aria-live="polite">
+          <div class="ct-form-success-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </div>
+          <div>
+            <p class="ct-form-success-heading">Message Received!</p>
+            <p class="ct-form-success-body">Thank you for reaching out to Mountain Crest Schools.
+              A member of our team will be in touch with you shortly.</p>
+          </div>
+        </div>
+
+        <!-- Aria live region for validation errors -->
+        <div id="ct-form-error-region" role="alert" aria-live="polite" class="sr-only"></div>
+
+        <form class="ct-form" id="ct-enquiry-form"
+              action="mailto:info@mountaincrestschools.ng"
+              method="POST" enctype="text/plain"
+              novalidate
+              aria-label="Enquiry form">
+
+          <!-- Honeypot — hidden from real users; bots fill this and get ignored -->
+          <div class="ct-honeypot" aria-hidden="true">
+            <label for="ct-website">Website</label>
+            <input type="text" id="ct-website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="ct-field-row">
+            <div class="ct-field-group">
+              <label class="ct-label" for="ct-name">
+                Full Name <span class="ct-required" aria-label="required">*</span>
+              </label>
+              <input class="ct-input" type="text" id="ct-name" name="full_name"
+                     placeholder="e.g. Chioma Okafor"
+                     required autocomplete="name"
+                     aria-required="true" />
+              <span class="ct-field-error" id="ct-name-error" role="alert"></span>
+            </div>
+            <div class="ct-field-group">
+              <label class="ct-label" for="ct-email">
+                Email Address <span class="ct-required" aria-label="required">*</span>
+              </label>
+              <input class="ct-input" type="email" id="ct-email" name="email"
+                     placeholder="e.g. chioma@email.com"
+                     required autocomplete="email"
+                     aria-required="true" />
+              <span class="ct-field-error" id="ct-email-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="ct-field-row">
+            <div class="ct-field-group">
+              <label class="ct-label" for="ct-phone">Phone Number</label>
+              <input class="ct-input" type="tel" id="ct-phone" name="phone"
+                     placeholder="e.g. +234 800 000 0000"
+                     autocomplete="tel" />
+            </div>
+            <div class="ct-field-group">
+              <label class="ct-label" for="ct-enquiry-type">
+                Nature of Enquiry <span class="ct-required" aria-label="required">*</span>
+              </label>
+              <div class="ct-select-wrap">
+                <select class="ct-input ct-select" id="ct-enquiry-type" name="enquiry_type"
+                        required aria-required="true">
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="general">General Enquiry</option>
+                  <option value="admissions">Admissions</option>
+                  <option value="academics">Academics &amp; Curriculum</option>
+                  <option value="careers">Careers</option>
+                  <option value="other">Other</option>
+                </select>
+                <svg class="ct-select-arrow" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                  <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="ct-field-error" id="ct-type-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="ct-field-group">
+            <label class="ct-label" for="ct-year-group">Child's Current Year Group
+              <span class="ct-label-optional">(optional)</span>
+            </label>
+            <input class="ct-input" type="text" id="ct-year-group" name="year_group"
+                   placeholder="e.g. Year 7, JSS 2, Primary 4" />
+          </div>
+
+          <div class="ct-field-group">
+            <label class="ct-label" for="ct-message">
+              Your Message <span class="ct-required" aria-label="required">*</span>
+            </label>
+            <textarea class="ct-input ct-textarea" id="ct-message" name="message"
+                      placeholder="Tell us how we can help…"
+                      rows="5"
+                      required aria-required="true"></textarea>
+            <span class="ct-field-error" id="ct-message-error" role="alert"></span>
+          </div>
+
+          <div class="ct-form-footer">
+            <button type="submit" class="btn-primary ct-submit-btn" id="ct-submit-btn">
+              <span class="ct-btn-label">Send Enquiry</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M2 8h12M8 2l6 6-6 6" stroke="currentColor" stroke-width="1.6"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <p class="ct-form-note">
+              Your details are kept strictly confidential and will only be
+              used to respond to your enquiry.
+            </p>
+          </div>
+
+        </form>
+      </div><!-- end .ct-form-col -->
+
+      <!-- ── Right — Map + Info Card ────────────────────────────── -->
+      <div class="ct-map-col">
+
+        <div class="ct-map-wrap">
+          <!-- [REPLACE] — swap this iframe src with the real Google Maps embed URL
+               for Mountain Crest Schools, Owerri, Imo State.
+               Generate at: https://www.google.com/maps/embed
+               Keep the title attribute for accessibility. -->
+          <iframe
+            class="ct-map-iframe"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.0!2d7.03!3d5.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sMountain+Crest+Schools!5e0!3m2!1sen!2sng!4v1000000000000"
+            title="Mountain Crest Schools campus location on Google Maps"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Address info card below the map -->
+        <div class="ct-address-card">
+          <div class="ct-address-row">
+            <div class="ct-address-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <strong class="ct-address-label">Campus Address</strong>
+              <!-- [REPLACE — full street address] -->
+              <p>[Street Address], Owerri,<br>Imo State, Nigeria</p>
+            </div>
+          </div>
+          <div class="ct-address-row">
+            <div class="ct-address-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+            </div>
+            <div>
+              <strong class="ct-address-label">Phone</strong>
+              <!-- [REPLACE] -->
+              <p><a href="tel:+2348000000000">+234 800 000 0000</a></p>
+            </div>
+          </div>
+          <div class="ct-address-row">
+            <div class="ct-address-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 6 12 13 2 6"/>
+              </svg>
+            </div>
+            <div>
+              <strong class="ct-address-label">Email</strong>
+              <!-- [REPLACE] -->
+              <p><a href="mailto:info@mountaincrestschools.ng">info@mountaincrestschools.ng</a></p>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Mountain+Crest+Schools+Owerri"
+             class="ct-map-link" target="_blank" rel="noopener noreferrer">
+            <!-- [REPLACE — real Google Maps URL for the school] -->
+            Open in Google Maps
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+      </div><!-- end .ct-map-col -->
+
+    </div><!-- end .ct-form-container -->
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 5 — OPENING HOURS & INFO STRIP (Bucket C — new)
+       Navy background. Three columns: hours, term info, socials.
+  ============================================================ -->
+  <section class="ct-hours-section" aria-label="Opening hours and contact information">
+    <div class="container">
+      <div class="ct-hours-grid">
+
+        <!-- Column 1 — Office Hours -->
+        <div class="ct-hours-col reveal">
+          <span class="u-eyebrow u-eyebrow--muted">Office Hours</span>
+          <h3 class="ct-hours-heading">When to Reach Us</h3>
+          <div class="ct-hours-list">
+            <div class="ct-hours-row">
+              <span class="ct-hours-day">Monday – Friday</span>
+              <!-- [REPLACE hours] -->
+              <span class="ct-hours-time">8:00 AM – 4:30 PM</span>
+            </div>
+            <div class="ct-hours-row">
+              <span class="ct-hours-day">Saturday</span>
+              <!-- [REPLACE hours] -->
+              <span class="ct-hours-time">9:00 AM – 1:00 PM</span>
+            </div>
+            <div class="ct-hours-row">
+              <span class="ct-hours-day">Sunday</span>
+              <span class="ct-hours-time ct-hours-closed">Closed</span>
+            </div>
+          </div>
+          <p class="ct-hours-note">
+            <!-- [REPLACE — update if hours differ during school terms vs holidays] -->
+            Hours may vary during school holidays and public holidays.
+          </p>
+        </div>
+
+        <!-- Column 2 — Term & Admissions -->
+        <div class="ct-hours-col reveal">
+          <span class="u-eyebrow u-eyebrow--muted">Admissions &amp; Terms</span>
+          <h3 class="ct-hours-heading">Key Dates</h3>
+          <ul class="ct-terms-list">
+            <li class="ct-terms-item">
+              <span class="ct-terms-dot" aria-hidden="true"></span>
+              <!-- [REPLACE — actual term dates] -->
+              <span>Term 1: September – December [REPLACE]</span>
+            </li>
+            <li class="ct-terms-item">
+              <span class="ct-terms-dot" aria-hidden="true"></span>
+              <span>Term 2: January – April [REPLACE]</span>
+            </li>
+            <li class="ct-terms-item">
+              <span class="ct-terms-dot" aria-hidden="true"></span>
+              <span>Term 3: May – July [REPLACE]</span>
+            </li>
+          </ul>
+          <p class="ct-hours-note">
+            Admissions enquiries are welcome year-round. The admissions
+            office is open during school term and holiday periods.
+          </p>
+          <a href="admissions.html" class="u-arrow-link u-arrow-link ct-hours-link">
+            View Full Admissions Guide
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Column 3 — Social Media -->
+        <div class="ct-hours-col reveal">
+          <span class="u-eyebrow u-eyebrow--muted">Follow Us</span>
+          <h3 class="ct-hours-heading">Stay Connected</h3>
+          <p class="ct-social-intro">
+            Follow Mountain Crest Schools on social media for news,
+            events, student achievements, and campus life.
+          </p>
+          <div class="ct-social-grid" aria-label="Social media links">
+            <a href="#" class="ct-social-item" aria-label="Follow us on Facebook" target="_blank" rel="noopener"><!-- [REPLACE href] -->
+              <span class="ct-social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5 3.66 9.13 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.45 2.91h-2.33V22c4.78-.81 8.44-4.94 8.44-9.94Z"/>
+                </svg>
+              </span>
+              <span class="ct-social-label">Facebook</span>
+            </a>
+            <a href="#" class="ct-social-item" aria-label="Follow us on Instagram" target="_blank" rel="noopener"><!-- [REPLACE href] -->
+              <span class="ct-social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              <span class="ct-social-label">Instagram</span>
+            </a>
+            <a href="#" class="ct-social-item" aria-label="Watch us on YouTube" target="_blank" rel="noopener"><!-- [REPLACE href] -->
+              <span class="ct-social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M22 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C18.4 5.2 12 5.2 12 5.2s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7Z"/>
+                  <path d="M10 9.6v4.8l4.2-2.4Z" fill="white" stroke="none"/>
+                </svg>
+              </span>
+              <span class="ct-social-label">YouTube</span>
+            </a>
+            <a href="#" class="ct-social-item" aria-label="Follow us on X (Twitter)" target="_blank" rel="noopener"><!-- [REPLACE href] -->
+              <span class="ct-social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.5 3h3l-6.6 7.6L21.5 21h-5.8l-4.5-6-5.2 6H2.9l7.1-8.1L2.2 3h5.9l4.1 5.5L17.5 3Zm-2 16h1.7L8.6 5h-1.8l8.7 14Z"/>
+                </svg>
+              </span>
+              <span class="ct-social-label">X / Twitter</span>
+            </a>
+            <a href="#" class="ct-social-item" aria-label="Connect on LinkedIn" target="_blank" rel="noopener"><!-- [REPLACE href] -->
+              <span class="ct-social-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18.1H5.7V9.7h2.6v8.4ZM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.1 9.5h-2.6v-4.1c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v4h-2.6s.1-6.8 0-7.5h2.6v1.1c.3-.5 1-1.3 2.3-1.3 1.7 0 3 1.1 3 3.4v4.3Z"/>
+                </svg>
+              </span>
+              <span class="ct-social-label">LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 6 — NEWSLETTER SUBSCRIPTION BANNER (Bucket C — new)
+       Dedicated section for the contact page. Off-white bg.
+       The News & Events page has its own ne-newsletter-* version;
+       this is a new ct-newsletter-* variant with slightly different
+       layout (two-column split on desktop).
+  ============================================================ -->
+  <section class="ct-newsletter-section" aria-label="Newsletter subscription">
+    <div class="container ct-newsletter-inner">
+
+      <div class="ct-newsletter-text">
+        <span class="u-eyebrow">Stay Informed</span>
+        <h2 class="ct-newsletter-heading">Stay Connected<br>with Mountain Crest</h2>
+        <p class="ct-newsletter-sub">
+          Receive the latest school news, events, admissions updates,
+          and academic achievements directly in your inbox.
+        </p>
+      </div>
+
+      <div class="ct-newsletter-form-col">
+        <div class="ct-newsletter-success" id="ct-newsletter-success" hidden
+             role="alert" aria-live="polite">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+          <span>You're subscribed — thank you!</span>
+        </div>
+
+        <form class="ct-newsletter-form" id="ct-newsletter-form"
+              aria-label="Newsletter signup"
+              novalidate>
+          <!-- [REPLACE — update form action to Mailchimp / Brevo / ConvertKit endpoint] -->
+          <label class="sr-only" for="ct-nl-email">Email address</label>
+          <div class="ct-nl-row">
+            <input class="ct-nl-input" type="email" id="ct-nl-email"
+                   name="email" placeholder="Enter your email address"
+                   required autocomplete="email"
+                   aria-required="true" />
+            <button type="submit" class="btn-primary ct-nl-btn">Subscribe</button>
+          </div>
+          <p class="ct-nl-note">
+            We respect your privacy. No spam, ever. Unsubscribe at any time.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 7 — FOOTER (Bucket A — verbatim from index.html,
+       with footer links updated to point to real page files)
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- ── Column 1 — Brand ──────────────────────────────────── -->
+        <div class="footer-col">
+          <div class="footer-brand-logo">
+            <div class="footer-logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+                <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+                <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="footer-logo-text">
+              <span class="footer-logo-name">Mountain Crest</span>
+              <span class="footer-logo-sub">Schools</span>
+            </div>
+          </div>
+
+          <p class="footer-tagline">"Excellence in Education, Character in Life"</p>
+
+          <p class="footer-mission">
+            A model primary and secondary school in Owerri, Imo State, delivering
+            dual Nigerian and Cambridge International education since 2010.
+            <!-- [REPLACE founding year if different] -->
+          </p>
+
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="footer-social-link" aria-label="Facebook"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5 3.66 9.13 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.45 2.91h-2.33V22c4.78-.81 8.44-4.94 8.44-9.94Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C18.4 5.2 12 5.2 12 5.2s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7Z"/>
+                <path d="M10 9.6v4.8l4.2-2.4Z" fill="#1A4B6E" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter / X"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.5 3h3l-6.6 7.6L21.5 21h-5.8l-4.5-6-5.2 6H2.9l7.1-8.1L2.2 3h5.9l4.1 5.5L17.5 3Zm-2 16h1.7L8.6 5h-1.8l8.7 14Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18.1H5.7V9.7h2.6v8.4ZM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.1 9.5h-2.6v-4.1c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v4h-2.6s.1-6.8 0-7.5h2.6v1.1c.3-.5 1-1.3 2.3-1.3 1.7 0 3 1.1 3 3.4v4.3Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Column 2 — Quick Links ────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Quick Links</h3>
+          <nav aria-label="Footer navigation">
+            <div class="footer-links">
+              <a href="index.html"      class="footer-link">Home</a>
+              <a href="about.html"      class="footer-link">About Us</a>
+              <a href="academics.html"  class="footer-link">Academics</a>
+              <a href="admissions.html" class="footer-link">Admissions</a>
+              <a href="facilities.html" class="footer-link">Facilities</a>
+              <a href="news-events.html" class="footer-link">News &amp; Events</a>
+              <a href="contact.html"    class="footer-link">Contact Us</a>
+              <a href="careers.html"    class="footer-link">Careers</a>
+            </div>
+          </nav>
+        </div>
+
+        <!-- ── Column 3 — Contact ────────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Get in Touch</h3>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>
+              Mountain Crest Schools<br>
+              [Street Address], Owerri,<br>
+              Imo State, Nigeria
+              <!-- [REPLACE with real street address] -->
+            </span>
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+            </svg>
+            <a href="tel:+2348000000000">+234 800 000 0000</a><!-- [REPLACE] -->
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M22 6 12 13 2 6"/>
+            </svg>
+            <a href="mailto:info@mountaincrestschools.ng">info@mountaincrestschools.ng</a><!-- [REPLACE] -->
+          </div>
+
+          <a href="https://maps.google.com" class="footer-map-link" target="_blank" rel="noopener"><!-- [REPLACE] -->
+            View on Google Maps
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- ── Column 4 — Newsletter ─────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Stay Informed</h3>
+          <p class="footer-newsletter-text">
+            Get the latest news, events and admissions updates delivered
+            straight to your inbox.
+          </p>
+
+          <form class="footer-newsletter-form" id="footer-newsletter-form" aria-label="Newsletter signup">
+            <input
+              type="email"
+              class="footer-newsletter-input"
+              id="footer-newsletter-email"
+              placeholder="Your email address"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+          </form>
+
+          <div class="footer-newsletter-success" id="footer-newsletter-success">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Thank you — you're subscribed!</span>
+          </div>
+
+          <p class="footer-newsletter-note">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
+        </div>
+
+      </div><!-- end .footer-grid -->
+    </div>
+
+    <!-- ── Bottom bar ────────────────────────────────────────────── -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">
+          © 2026 Mountain Crest Schools. All rights reserved.
+        </p>
+        <div class="footer-legal-links">
+          <a href="/privacy" class="footer-legal-link">Privacy Policy</a>
+          <a href="/terms"   class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js" defer></script>
+
+</body>
+</html>

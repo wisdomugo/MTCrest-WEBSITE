@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Stay up to date with the latest news, events, announcements and school life at Mountain Crest Schools — Owerri's premier model school." />
+  <title>News &amp; Events | Mountain Crest Schools</title>
+
+  <!-- Google Fonts — same as all pages -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SECTION 01 — STICKY NAV  (Bucket A — exact copy from index.html)
+       Active link: News & Events
+  ══════════════════════════════════════════════════════════════ -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="nav-logo" aria-label="Mountain Crest Schools — Home">
+        <div class="nav-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+            <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+            <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Mountain Crest</span>
+          <span class="nav-logo-sub">Schools</span>
+        </div>
+      </a>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html"       class="nav-link">Home</a></li>
+          <li><a href="about.html"       class="nav-link">About</a></li>
+          <li><a href="academics.html"   class="nav-link">Academics</a></li>
+          <li><a href="admissions.html"  class="nav-link">Admissions</a></li>
+          <li><a href="facilities.html"  class="nav-link">Facilities</a></li>
+          <li><a href="news-events.html" class="nav-link active" aria-current="page">News &amp; Events</a></li>
+          <li><a href="contact.html"     class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="admissions.html" class="btn-nav-enrol u-pill u-pill--gold">Enrol Now</a>
+        <button class="nav-hamburger" id="nav-hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile full-screen menu -->
+  <div class="mobile-menu" id="mobile-menu"
+       role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html"       class="mobile-nav-link" onclick="closeMenu()">Home</a></li>
+        <li><a href="about.html"       class="mobile-nav-link" onclick="closeMenu()">About</a></li>
+        <li><a href="academics.html"   class="mobile-nav-link" onclick="closeMenu()">Academics</a></li>
+        <li><a href="admissions.html"  class="mobile-nav-link" onclick="closeMenu()">Admissions</a></li>
+        <li><a href="facilities.html"  class="mobile-nav-link" onclick="closeMenu()">Facilities</a></li>
+        <li><a href="news-events.html" class="mobile-nav-link active" onclick="closeMenu()">News &amp; Events</a></li>
+        <li><a href="contact.html"     class="mobile-nav-link" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="admissions.html" class="mobile-enrol-btn" onclick="closeMenu()">Enrol Your Child Today</a>
+      <div class="mobile-contact-info">
+        Owerri, Imo State, Nigeria<br>
+        <a href="tel:+2348000000000">+234 800 000 0000</a> <!-- REPLACE -->
+      </div>
+    </div>
+  </div>
+
+
+  <main>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 02 — PAGE HERO
+         Full-bleed lifestyle campus photo · dual-audience hero
+         CTA 1: Browse News (→ #news-grid)
+         CTA 2: Take Virtual Tour (→ #virtual-tour)
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-hero" aria-label="News and Events hero">
+      <div class="ne-hero-bg" aria-hidden="true"></div>
+      <div class="ne-hero-overlay" aria-hidden="true"></div>
+
+      <div class="ne-hero-content container">
+        <div class="ne-hero-inner u-frosted-panel">
+          <span class="ne-hero-eyebrow u-eyebrow--muted">School Life &amp; Community</span>
+          <h1 class="ne-hero-h1">The Heart of Mountain Crest — Stories, Events &amp; Campus Life</h1>
+          <p class="ne-hero-sub">Stay close to school life — read the latest news, explore our events calendar, and discover our campus through a virtual walkthrough.</p>
+          <div class="ne-hero-divider" aria-hidden="true"></div>
+          <div class="ne-hero-cta-row">
+            <a href="#news-grid" class="btn-cta-primary">
+              Browse Latest News
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#virtual-tour" class="btn-cta-ghost">
+              Take a Virtual Tour
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="ne-hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="ne-scroll-arrow"></div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 03 — LIVE PULSE BAR
+         5 school-vitals stats · off-white · count-up animation
+         id="ne-pulse" — null-guarded IIFE in index5.js
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-pulse" id="ne-pulse" aria-label="School activity overview">
+      <div class="container">
+        <div class="ne-pulse-strip">
+
+          <div class="ne-pulse-item">
+            <div class="ne-pulse-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16v16H4z" opacity="0"/><rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <span class="ne-pulse-number" data-target="24" data-suffix="+">0+</span>
+            <span class="ne-pulse-label">News &amp; Articles</span>
+          </div>
+
+          <div class="ne-pulse-divider" aria-hidden="true"></div>
+
+          <div class="ne-pulse-item">
+            <div class="ne-pulse-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+              </svg>
+            </div>
+            <span class="ne-pulse-number" data-target="8" data-suffix="">0</span>
+            <span class="ne-pulse-label">Upcoming Events</span>
+          </div>
+
+          <div class="ne-pulse-divider" aria-hidden="true"></div>
+
+          <div class="ne-pulse-item">
+            <div class="ne-pulse-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <span class="ne-pulse-number" data-target="800" data-suffix="+">0+</span>
+            <span class="ne-pulse-label">Students Enrolled</span>
+          </div>
+
+          <div class="ne-pulse-divider" aria-hidden="true"></div>
+
+          <div class="ne-pulse-item">
+            <div class="ne-pulse-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <span class="ne-pulse-number" data-target="4" data-suffix="">0</span>
+            <span class="ne-pulse-label">School Divisions</span>
+          </div>
+
+          <div class="ne-pulse-divider" aria-hidden="true"></div>
+
+          <div class="ne-pulse-item">
+            <div class="ne-pulse-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </div>
+            <span class="ne-pulse-number" data-target="95" data-suffix="%">0%</span>
+            <span class="ne-pulse-label">Avg Pass Rate</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 04 — FILTERABLE NEWS & BLOG GRID
+         id="news-grid" — smooth-scroll target from hero CTA
+         Featured hero-card (first) + 3-col standard grid
+         Filter: All · News · Blog · Announcements · Sports · Community
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-news-section" id="news-grid" aria-label="News and blog articles">
+      <div class="container">
+
+        <!-- Section header -->
+        <div class="ne-news-header u-header-block">
+          <span class="u-eyebrow">Latest from the School</span>
+          <h2 class="u-section-heading">News, Stories &amp; Announcements</h2>
+          <div class="u-gold-rule" style="margin: var(--space-md) auto;"></div>
+          <p class="ne-news-subtext">Everything happening at Mountain Crest — academic news, event highlights, staff blog posts, and community stories.</p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="ne-filter-bar" role="tablist" aria-label="Filter articles by category" id="ne-news-filter">
+          <button class="ne-filter-tab ne-filter-active" role="tab" aria-selected="true"  data-filter="all"            aria-controls="ne-article-grid">All</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-filter="news"           aria-controls="ne-article-grid">News</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-filter="blog"           aria-controls="ne-article-grid">Blog</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-filter="announcements"  aria-controls="ne-article-grid">Announcements</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-filter="sports"         aria-controls="ne-article-grid">Sports</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-filter="community"      aria-controls="ne-article-grid">Community</button>
+        </div>
+
+        <!-- Featured article (full-width hero card) -->
+        <article class="ne-featured-card reveal" data-category="news" aria-label="Featured article">
+          <div class="ne-featured-img">
+            <!-- REPLACE: featured article hero image -->
+            <div class="ne-ph ne-ph-featured" aria-hidden="true"></div>
+            <span class="ne-cat-badge ne-cat-news u-pill">News</span>
+          </div>
+          <div class="ne-featured-body">
+            <div class="ne-featured-meta">
+              <span class="ne-article-date">
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
+                  <path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+                15 June 2026 <!-- REPLACE -->
+              </span>
+              <span class="ne-read-time">· 4 min read</span>
+            </div>
+            <h3 class="ne-featured-title">Mountain Crest Students Excel in 2026 Cambridge IGCSE Examinations</h3> <!-- REPLACE -->
+            <p class="ne-featured-excerpt">Our Senior Secondary candidates achieved outstanding results in this year's Cambridge IGCSE examinations, with over 90% securing distinctions across core subjects including Mathematics, Sciences, and English Language. This result affirms our dual-curriculum commitment...</p> <!-- REPLACE -->
+            <a href="#" class="u-arrow-link ne-read-more-link">
+              Read the Full Story
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Standard article grid -->
+        <div class="ne-article-grid" id="ne-article-grid" aria-live="polite">
+
+          <!-- Card 1 — Blog -->
+          <article class="ne-article-card reveal" data-category="blog">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-blog" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-blog u-pill">Blog</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">10 June 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 3 min read</span>
+              </div>
+              <h3 class="ne-card-title">Why We Teach Critical Thinking From Year 1</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">Our Early Years lead educator explains how Mountain Crest builds problem-solving habits from the very first day in the classroom — and why this gives our learners a lifelong advantage.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 — Announcement -->
+          <article class="ne-article-card reveal" data-category="announcements">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-announce" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-announce u-pill">Announcement</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">8 June 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 2 min read</span>
+              </div>
+              <h3 class="ne-card-title">Third Term Resumption Date &amp; New Academic Calendar</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">Please note that Third Term resumes on Monday 14th July 2026. The full updated academic calendar for the 2025/2026 session is now available for download from the Admissions page.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 — Sports -->
+          <article class="ne-article-card reveal" data-category="sports">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-sports" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-sports u-pill">Sports</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">5 June 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 3 min read</span>
+              </div>
+              <h3 class="ne-card-title">Inter-House Athletics: Eagles House Clinch 2026 Championship</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">It was an electric day on the sports grounds as all four houses competed fiercely for the championship title. Eagles House emerged victorious after a stunning performance in the relay and field events.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 — News -->
+          <article class="ne-article-card reveal" data-category="news">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-news2" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-news u-pill">News</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">2 June 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 4 min read</span>
+              </div>
+              <h3 class="ne-card-title">New Science &amp; Technology Wing Opens on Main Campus</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">Mountain Crest is proud to unveil our newly built Science and Technology Wing, equipped with state-of-the-art laboratories, an ICT suite, and dedicated maker spaces for secondary students.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5 — Community -->
+          <article class="ne-article-card reveal" data-category="community">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-community" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-community u-pill">Community</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">28 May 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 5 min read</span>
+              </div>
+              <h3 class="ne-card-title">Alumni Spotlight: Our Graduates Making Waves in Medicine &amp; Tech</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">We caught up with six Mountain Crest alumni who are now excelling in medicine, engineering, and technology across Nigeria and beyond — and what they credit to their years at the school.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 6 — Blog -->
+          <article class="ne-article-card reveal" data-category="blog">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-blog2" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-blog u-pill">Blog</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">20 May 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 6 min read</span>
+              </div>
+              <h3 class="ne-card-title">The Case for Dual Curriculum: Nigerian + Cambridge IGCSE in One School</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">Why offering both WAEC/NECO and Cambridge IGCSE isn't a compromise — it's a competitive advantage. Our Academic Director breaks down how we make it work for every student.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Cards 7–9: hidden initially, revealed by Load More -->
+          <!-- Card 7 — Sports (hidden) -->
+          <article class="ne-article-card ne-card-hidden reveal" data-category="sports">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-sports2" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-sports u-pill">Sports</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">15 May 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 2 min read</span>
+              </div>
+              <h3 class="ne-card-title">Football Team Reaches State-Level Finals for First Time</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">Mountain Crest's under-17 football squad made history this term by reaching the Imo State Schools Football Championship finals — a first for the school in five years.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 8 — Community (hidden) -->
+          <article class="ne-article-card ne-card-hidden reveal" data-category="community">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-community2" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-community u-pill">Community</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">8 May 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 4 min read</span>
+              </div>
+              <h3 class="ne-card-title">Annual Community Outreach Day: Students Give Back to Owerri</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">More than 200 students volunteered at community outreach points across Owerri on this year's Community Day — planting trees, teaching younger children, and supporting local food drives.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 9 — Announcement (hidden) -->
+          <article class="ne-article-card ne-card-hidden reveal" data-category="announcements">
+            <div class="ne-card-img">
+              <div class="ne-ph ne-ph-announce2" aria-hidden="true"></div><!-- REPLACE: article thumbnail -->
+              <span class="ne-cat-badge ne-cat-announce u-pill">Announcement</span>
+            </div>
+            <div class="ne-card-body">
+              <div class="ne-article-meta">
+                <span class="ne-article-date">1 May 2026</span><!-- REPLACE -->
+                <span class="ne-read-time">· 2 min read</span>
+              </div>
+              <h3 class="ne-card-title">2026/2027 Admissions Now Open — Early Enrolment Discount Available</h3><!-- REPLACE -->
+              <p class="ne-card-excerpt">Applications for the 2026/2027 academic session are now open. Families who submit completed forms before 31st July 2026 will qualify for the Early Enrolment Fee Discount.</p><!-- REPLACE -->
+              <div class="ne-card-rule"></div>
+              <a href="#" class="u-arrow-link ne-card-link">Read More
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div><!-- end #ne-article-grid -->
+
+        <!-- Load More -->
+        <div class="ne-load-more-wrap">
+          <button class="btn-ghost ne-load-more-btn" id="ne-load-more" data-shown="6" data-total="9">
+            Load More Stories
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+      </div><!-- end container -->
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 05 — EVENTS CALENDAR
+         Deep navy background · horizontal event strips
+         "Add to Calendar" links via JS data attributes
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-events-section" aria-label="Upcoming events calendar">
+      <div class="container">
+
+        <div class="ne-events-header u-header-block">
+          <span class="u-eyebrow u-eyebrow--muted">Upcoming Events</span>
+          <h2 class="u-section-heading u-section-heading--on-dark">Don't Miss a Moment</h2>
+          <div class="u-gold-rule" style="margin: var(--space-md) auto; opacity: 0.7;"></div>
+          <p class="ne-events-subtext">From open days to inter-house competitions — here is what's on the Mountain Crest calendar this term.</p>
+        </div>
+
+        <ul class="ne-event-list" aria-label="Events list">
+
+          <li class="ne-event-card reveal">
+            <div class="ne-event-date" aria-label="Date: July 12 2026">
+              <span class="ne-event-month">Jul</span>
+              <span class="ne-event-day">12</span>
+              <span class="ne-event-year">2026</span>
+            </div>
+            <div class="ne-event-body">
+              <span class="ne-event-badge ne-badge-openday u-pill">Open Day</span>
+              <h3 class="ne-event-title">School Open Day &amp; Campus Tour</h3><!-- REPLACE -->
+              <p class="ne-event-desc">Prospective families are invited to tour the campus, meet our teaching staff, and learn about our dual curriculum in detail. Light refreshments provided.</p><!-- REPLACE -->
+              <div class="ne-event-foot">
+                <span class="ne-event-time">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.5l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  10:00am – 2:00pm <!-- REPLACE --> &nbsp;|&nbsp; Main Campus, Owerri <!-- REPLACE -->
+                </span>
+                <a href="#"
+                   class="ne-cal-link"
+                   data-title="Mountain Crest Schools Open Day"
+                   data-date="20260712"
+                   data-end="20260712"
+                   aria-label="Add School Open Day July 12 to calendar"
+                   target="_blank" rel="noopener">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Add to Calendar
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="ne-event-card reveal">
+            <div class="ne-event-date" aria-label="Date: July 25 2026">
+              <span class="ne-event-month">Jul</span>
+              <span class="ne-event-day">25</span>
+              <span class="ne-event-year">2026</span>
+            </div>
+            <div class="ne-event-body">
+              <span class="ne-event-badge ne-badge-academic u-pill">Academic</span>
+              <h3 class="ne-event-title">End of Year Graduation &amp; Prize-Giving Ceremony</h3><!-- REPLACE -->
+              <p class="ne-event-desc">Our annual prize-giving ceremony celebrates the achievements of students across all divisions. Senior Secondary graduates will receive their certificates.</p><!-- REPLACE -->
+              <div class="ne-event-foot">
+                <span class="ne-event-time">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.5l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  9:00am – 1:00pm <!-- REPLACE --> &nbsp;|&nbsp; School Assembly Hall <!-- REPLACE -->
+                </span>
+                <a href="#"
+                   class="ne-cal-link"
+                   data-title="Mountain Crest Graduation Ceremony"
+                   data-date="20260725"
+                   data-end="20260725"
+                   aria-label="Add Graduation Ceremony July 25 to calendar"
+                   target="_blank" rel="noopener">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Add to Calendar
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="ne-event-card reveal">
+            <div class="ne-event-date" aria-label="Date: August 8 2026">
+              <span class="ne-event-month">Aug</span>
+              <span class="ne-event-day">08</span>
+              <span class="ne-event-year">2026</span>
+            </div>
+            <div class="ne-event-body">
+              <span class="ne-event-badge ne-badge-sports u-pill">Sports</span>
+              <h3 class="ne-event-title">Inter-House Sports Day 2026</h3><!-- REPLACE -->
+              <p class="ne-event-desc">All four houses — Eagles, Lions, Panthers, and Falcons — compete in track, field, and team events. Parents and guardians are warmly welcomed to cheer.</p><!-- REPLACE -->
+              <div class="ne-event-foot">
+                <span class="ne-event-time">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.5l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  8:00am – 4:00pm <!-- REPLACE --> &nbsp;|&nbsp; School Sports Grounds <!-- REPLACE -->
+                </span>
+                <a href="#"
+                   class="ne-cal-link"
+                   data-title="Mountain Crest Inter-House Sports Day"
+                   data-date="20260808"
+                   data-end="20260808"
+                   aria-label="Add Sports Day August 8 to calendar"
+                   target="_blank" rel="noopener">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Add to Calendar
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="ne-event-card reveal">
+            <div class="ne-event-date" aria-label="Date: September 5 2026">
+              <span class="ne-event-month">Sep</span>
+              <span class="ne-event-day">05</span>
+              <span class="ne-event-year">2026</span>
+            </div>
+            <div class="ne-event-body">
+              <span class="ne-event-badge ne-badge-academic u-pill">Academic</span>
+              <h3 class="ne-event-title">New Session Resumption Day — 2026/2027</h3><!-- REPLACE -->
+              <p class="ne-event-desc">The new academic session begins. All students in Early Years, Primary, Junior Secondary, and Senior Secondary are expected to resume with all required materials.</p><!-- REPLACE -->
+              <div class="ne-event-foot">
+                <span class="ne-event-time">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.5l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  7:30am <!-- REPLACE --> &nbsp;|&nbsp; Main Campus, Owerri <!-- REPLACE -->
+                </span>
+                <a href="#"
+                   class="ne-cal-link"
+                   data-title="Mountain Crest Schools New Session Resumption"
+                   data-date="20260905"
+                   data-end="20260905"
+                   aria-label="Add Resumption Day September 5 to calendar"
+                   target="_blank" rel="noopener">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Add to Calendar
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="ne-event-card reveal">
+            <div class="ne-event-date" aria-label="Date: September 19 2026">
+              <span class="ne-event-month">Sep</span>
+              <span class="ne-event-day">19</span>
+              <span class="ne-event-year">2026</span>
+            </div>
+            <div class="ne-event-body">
+              <span class="ne-event-badge ne-badge-parents u-pill">Parents</span>
+              <h3 class="ne-event-title">Parent-Teacher Conference — First Term</h3><!-- REPLACE -->
+              <p class="ne-event-desc">All parents and guardians are invited to meet with their child's form teachers and subject teachers. Individual progress reports will be discussed.</p><!-- REPLACE -->
+              <div class="ne-event-foot">
+                <span class="ne-event-time">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.5l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  9:00am – 3:00pm <!-- REPLACE --> &nbsp;|&nbsp; Classrooms &amp; Staff Rooms <!-- REPLACE -->
+                </span>
+                <a href="#"
+                   class="ne-cal-link"
+                   data-title="Mountain Crest Parent-Teacher Conference"
+                   data-date="20260919"
+                   data-end="20260919"
+                   aria-label="Add Parent-Teacher Conference September 19 to calendar"
+                   target="_blank" rel="noopener">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Add to Calendar
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="ne-event-card reveal">
+            <div class="ne-event-date" aria-label="Date: October 3 2026">
+              <span class="ne-event-month">Oct</span>
+              <span class="ne-event-day">03</span>
+              <span class="ne-event-year">2026</span>
+            </div>
+            <div class="ne-event-body">
+              <span class="ne-event-badge ne-badge-arts u-pill">Arts &amp; Culture</span>
+              <h3 class="ne-event-title">Annual Science &amp; Technology Fair 2026</h3><!-- REPLACE -->
+              <p class="ne-event-desc">Students from Junior and Senior Secondary present their science projects, inventions, and technology prototypes to a judging panel. Open to parents and the public.</p><!-- REPLACE -->
+              <div class="ne-event-foot">
+                <span class="ne-event-time">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.5l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  10:00am – 4:00pm <!-- REPLACE --> &nbsp;|&nbsp; School Hall &amp; Grounds <!-- REPLACE -->
+                </span>
+                <a href="#"
+                   class="ne-cal-link"
+                   data-title="Mountain Crest Science and Technology Fair"
+                   data-date="20261003"
+                   data-end="20261003"
+                   aria-label="Add Science Fair October 3 to calendar"
+                   target="_blank" rel="noopener">
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 5h12M5 1v2.5M9 1v2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                  Add to Calendar
+                </a>
+              </div>
+            </div>
+          </li>
+
+        </ul><!-- end .ne-event-list -->
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 06 — ANNOUNCEMENTS TICKER + NOTICE BOARD
+         Off-white · CSS marquee ticker (pauses on hover)
+         2-col pinned notice cards
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-announce-section" aria-label="Announcements and notices">
+      <div class="container">
+        <div class="ne-announce-header u-header-block">
+          <span class="u-eyebrow">Notice Board</span>
+          <h2 class="u-section-heading">Announcements &amp; Notices</h2>
+          <div class="u-gold-rule" style="margin: var(--space-md) auto;"></div>
+        </div>
+      </div>
+
+      <!-- Ticker band -->
+      <div class="ne-ticker" role="marquee" aria-label="Scrolling school announcements ticker" aria-live="off">
+        <div class="ne-ticker-track">
+          <!-- REPLACE all ticker items with actual announcements -->
+          <span class="ne-ticker-item">📅 Third Term resumes Monday 14th July 2026</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">📢 2026/2027 Admissions now open — apply before 31st July for early enrolment discount</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">🏆 Cambridge IGCSE Results: 90%+ distinction rate — congratulations Class of 2026!</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">🎓 Graduation Ceremony: Friday 25th July 2026 — all parents invited</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">⚽ Eagles House crowned 2026 Inter-House Athletics Champions</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">📚 New Science &amp; Technology Wing now open on campus</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">📅 Third Term resumes Monday 14th July 2026</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">📢 2026/2027 Admissions now open — apply before 31st July for early enrolment discount</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">🏆 Cambridge IGCSE Results: 90%+ distinction rate — congratulations Class of 2026!</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">🎓 Graduation Ceremony: Friday 25th July 2026 — all parents invited</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">⚽ Eagles House crowned 2026 Inter-House Athletics Champions</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+          <span class="ne-ticker-item">📚 New Science &amp; Technology Wing now open on campus</span>
+          <span class="ne-ticker-sep" aria-hidden="true">◆</span>
+        </div>
+      </div>
+
+      <!-- Pinned notice cards -->
+      <div class="container">
+        <div class="ne-notice-grid">
+
+          <div class="ne-notice-card reveal">
+            <span class="ne-pinned-badge" aria-label="Pinned notice">Pinned</span>
+            <h3 class="ne-notice-title">Third Term Resumption — 14th July 2026</h3><!-- REPLACE -->
+            <span class="ne-notice-date">Issued: 1 June 2026</span><!-- REPLACE -->
+            <p class="ne-notice-body">Third Term of the 2025/2026 academic session begins on Monday, 14th July 2026. All students are to resume in full school uniform. Refer to the academic calendar for mid-term break and end-of-term dates.</p><!-- REPLACE -->
+          </div>
+
+          <div class="ne-notice-card reveal">
+            <span class="ne-pinned-badge" aria-label="Pinned notice">Pinned</span>
+            <h3 class="ne-notice-title">2026/2027 Admissions Now Open</h3><!-- REPLACE -->
+            <span class="ne-notice-date">Issued: 15 May 2026</span><!-- REPLACE -->
+            <p class="ne-notice-body">Enrolment for the 2026/2027 academic session is open across all school divisions. Visit the Admissions page to download the application form or submit an online inquiry. Early bird discount available before 31st July 2026.</p><!-- REPLACE -->
+            <a href="admissions.html" class="u-arrow-link ne-notice-link">
+              Visit Admissions Page
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="ne-notice-card reveal">
+            <span class="ne-pinned-badge" aria-label="Pinned notice">Pinned</span>
+            <h3 class="ne-notice-title">School Fees — Second Instalment Deadline</h3><!-- REPLACE -->
+            <span class="ne-notice-date">Issued: 10 May 2026</span><!-- REPLACE -->
+            <p class="ne-notice-body">Parents and guardians are reminded that the deadline for the second instalment of school fees for the 2025/2026 session is 30th June 2026. Please contact the Bursary office for payment details.</p><!-- REPLACE -->
+          </div>
+
+          <div class="ne-notice-card reveal">
+            <span class="ne-pinned-badge" aria-label="Pinned notice">Pinned</span>
+            <h3 class="ne-notice-title">Updated School Uniform Policy — Effective New Session</h3><!-- REPLACE -->
+            <span class="ne-notice-date">Issued: 3 May 2026</span><!-- REPLACE -->
+            <p class="ne-notice-body">The updated school uniform policy takes effect from the 2026/2027 academic session. Please review the policy document and ensure your child's uniform meets the new specifications before resumption.</p><!-- REPLACE -->
+            <a href="#" class="u-arrow-link ne-notice-link">
+              Download Policy PDF <!-- REPLACE href with actual PDF link -->
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v8M4 7l3 3 3-3M2 12h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+        </div><!-- end .ne-notice-grid -->
+
+        <div class="ne-all-announce-wrap">
+          <a href="#" class="u-arrow-link">
+            See All Announcements
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 07 — SCHOOL LIFE GALLERY
+         White background · 4-col masonry CSS grid
+         Filter tabs · hover overlay · lightbox
+         id="ne-gallery-grid" — null-guarded IIFE in index5.js
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-gallery-section" aria-label="School life photo gallery">
+      <div class="container">
+
+        <div class="ne-gallery-header u-header-block">
+          <span class="u-eyebrow">School Life</span>
+          <h2 class="u-section-heading">See Mountain Crest in Motion</h2>
+          <div class="u-gold-rule" style="margin: var(--space-md) auto;"></div>
+          <p class="ne-gallery-subtext">Real moments from our school community — students learning, growing, and thriving together.</p>
+        </div>
+
+        <!-- Gallery filter tabs -->
+        <div class="ne-filter-bar ne-gallery-filter-bar" role="tablist" aria-label="Filter gallery by category" id="ne-gallery-filter">
+          <button class="ne-filter-tab ne-filter-active" role="tab" aria-selected="true"  data-gfilter="all"       aria-controls="ne-gallery-grid">All</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-gfilter="events"    aria-controls="ne-gallery-grid">Events</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-gfilter="classroom" aria-controls="ne-gallery-grid">Classroom Life</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-gfilter="sports"    aria-controls="ne-gallery-grid">Sports</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-gfilter="arts"      aria-controls="ne-gallery-grid">Arts &amp; Culture</button>
+          <button class="ne-filter-tab"                  role="tab" aria-selected="false" data-gfilter="community" aria-controls="ne-gallery-grid">Community</button>
+        </div>
+
+        <!-- Gallery grid -->
+        <div class="ne-gallery-grid" id="ne-gallery-grid" aria-live="polite">
+
+          <!-- 12 placeholder gallery cards — REPLACE with real images -->
+          <div class="ne-gallery-card" data-gcategory="events" data-caption="Annual Prize-Giving Ceremony 2025" tabindex="0" role="button" aria-label="View: Annual Prize-Giving Ceremony 2025">
+            <div class="ne-g-ph ne-g-ph-1" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Annual Prize-Giving Ceremony 2025</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card ne-gallery-tall" data-gcategory="classroom" data-caption="Primary 4 Science Experiment" tabindex="0" role="button" aria-label="View: Primary 4 Science Experiment">
+            <div class="ne-g-ph ne-g-ph-2" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Primary 4 Science Experiment</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="sports" data-caption="Inter-House Athletics Finals" tabindex="0" role="button" aria-label="View: Inter-House Athletics Finals">
+            <div class="ne-g-ph ne-g-ph-3" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Inter-House Athletics Finals</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card ne-gallery-tall" data-gcategory="arts" data-caption="Annual Cultural Day Parade" tabindex="0" role="button" aria-label="View: Annual Cultural Day Parade">
+            <div class="ne-g-ph ne-g-ph-4" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Annual Cultural Day Parade</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="community" data-caption="Community Outreach Day 2025" tabindex="0" role="button" aria-label="View: Community Outreach Day 2025">
+            <div class="ne-g-ph ne-g-ph-5" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Community Outreach Day 2025</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="classroom" data-caption="Junior Secondary ICT Class" tabindex="0" role="button" aria-label="View: Junior Secondary ICT Class">
+            <div class="ne-g-ph ne-g-ph-6" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Junior Secondary ICT Class</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card ne-gallery-tall" data-gcategory="events" data-caption="End of Year Cultural Showcase" tabindex="0" role="button" aria-label="View: End of Year Cultural Showcase">
+            <div class="ne-g-ph ne-g-ph-7" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">End of Year Cultural Showcase</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="sports" data-caption="School Football Team Training" tabindex="0" role="button" aria-label="View: School Football Team Training">
+            <div class="ne-g-ph ne-g-ph-8" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">School Football Team Training</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="arts" data-caption="Drama Club End-of-Term Production" tabindex="0" role="button" aria-label="View: Drama Club End-of-Term Production">
+            <div class="ne-g-ph ne-g-ph-9" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Drama Club End-of-Term Production</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card ne-gallery-tall" data-gcategory="classroom" data-caption="Early Years Outdoor Learning Session" tabindex="0" role="button" aria-label="View: Early Years Outdoor Learning Session">
+            <div class="ne-g-ph ne-g-ph-10" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Early Years Outdoor Learning Session</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="community" data-caption="Parents Association Meeting 2025" tabindex="0" role="button" aria-label="View: Parents Association Meeting 2025">
+            <div class="ne-g-ph ne-g-ph-11" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">Parents Association Meeting 2025</span>
+            </div>
+          </div>
+
+          <div class="ne-gallery-card" data-gcategory="events" data-caption="School Open Day — Campus Tour" tabindex="0" role="button" aria-label="View: School Open Day — Campus Tour">
+            <div class="ne-g-ph ne-g-ph-12" aria-hidden="true"></div>
+            <div class="ne-gallery-overlay" aria-hidden="true">
+              <svg class="ne-gallery-zoom" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <span class="ne-gallery-caption">School Open Day — Campus Tour</span>
+            </div>
+          </div>
+
+        </div><!-- end #ne-gallery-grid -->
+
+        <!-- Lightbox (built in JS, this is just the anchor) -->
+        <div class="ne-lightbox" id="ne-lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+          <button class="ne-lb-close" id="ne-lb-close" aria-label="Close lightbox">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+          <button class="ne-lb-nav ne-lb-prev" id="ne-lb-prev" aria-label="Previous image">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="ne-lb-img-wrap">
+            <div class="ne-lb-img" id="ne-lb-img" aria-hidden="true"></div>
+            <p class="ne-lb-caption" id="ne-lb-caption"></p>
+          </div>
+          <button class="ne-lb-nav ne-lb-next" id="ne-lb-next" aria-label="Next image">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 08 — VIRTUAL SCHOOL TOUR
+         id="virtual-tour" — smooth-scroll target from hero CTA
+         Two-column: YouTube embed left · checklist panel right
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-virtual-section" id="virtual-tour" aria-label="Virtual campus tour">
+      <div class="container">
+
+        <div class="ne-virtual-header u-header-block">
+          <span class="u-eyebrow">Virtual Campus Tour</span>
+          <h2 class="u-section-heading">Can't Visit in Person? Explore Online.</h2>
+          <div class="u-gold-rule" style="margin: var(--space-md) auto;"></div>
+          <p class="ne-virtual-subtext">Our campus walkthrough lets you explore Mountain Crest from wherever you are — classrooms, labs, sports grounds, and more.</p>
+        </div>
+
+        <div class="ne-virtual-body">
+
+          <!-- YouTube embed (click-to-load) -->
+          <div class="ne-yt-wrapper" id="ne-yt-wrapper" data-yt-id="REPLACE_YOUTUBE_ID" aria-label="Campus walkthrough video — click to play">
+            <!-- PLACEHOLDER — replace data-yt-id attribute with actual YouTube video ID before launch -->
+            <div class="ne-yt-poster" aria-hidden="true">
+              <div class="ne-yt-gradient-bg"></div>
+            </div>
+            <button class="ne-yt-play-btn" aria-label="Play campus walkthrough video">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <circle cx="16" cy="16" r="16" fill="rgba(255,255,255,0.95)"/>
+                <polygon points="13,10 13,22 23,16" fill="#1A4B6E"/>
+              </svg>
+            </button>
+            <div class="ne-yt-label">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C18.4 5.2 12 5.2 12 5.2s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7Z"/><path d="M10 9.6v4.8l4.2-2.4Z" fill="#1A4B6E" stroke="none"/></svg>
+              Campus Walkthrough Video
+            </div>
+          </div>
+
+          <!-- Checklist panel -->
+          <div class="ne-tour-checklist">
+            <h3 class="ne-checklist-heading">What You'll See on Tour</h3>
+            <ul class="ne-checklist" aria-label="Campus tour highlights">
+              <li class="ne-check-item">
+                <svg class="ne-check-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#2D7A56"/><path d="M5 9.5l3 3 5-5.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Smart &amp; Interactive Classrooms
+              </li>
+              <li class="ne-check-item">
+                <svg class="ne-check-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#2D7A56"/><path d="M5 9.5l3 3 5-5.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Specialist Science &amp; ICT Labs
+              </li>
+              <li class="ne-check-item">
+                <svg class="ne-check-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#2D7A56"/><path d="M5 9.5l3 3 5-5.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Library &amp; Resource Centre
+              </li>
+              <li class="ne-check-item">
+                <svg class="ne-check-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#2D7A56"/><path d="M5 9.5l3 3 5-5.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Sports Fields &amp; Recreation Courts
+              </li>
+              <li class="ne-check-item">
+                <svg class="ne-check-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#2D7A56"/><path d="M5 9.5l3 3 5-5.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Arts &amp; Creative Studios
+              </li>
+              <li class="ne-check-item">
+                <svg class="ne-check-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#2D7A56"/><path d="M5 9.5l3 3 5-5.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                School Grounds &amp; Green Spaces
+              </li>
+            </ul>
+            <div class="ne-tour-cta-stack">
+              <a href="#" class="u-arrow-link" aria-label="Watch full campus walkthrough on YouTube (opens in new tab)" target="_blank" rel="noopener">
+                Watch on YouTube
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="facilities.html#book-tour" class="btn-cta-primary">
+                Book an In-Person Visit
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div><!-- end .ne-virtual-body -->
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 09 — NEWSLETTER SIGN-UP STRIP
+         Off-white · centred · inline email form
+         id="ne-newsletter-form"
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="ne-newsletter-section" aria-label="Newsletter sign-up">
+      <div class="container">
+        <div class="ne-newsletter-inner">
+
+          <div class="ne-newsletter-text-block">
+            <span class="u-eyebrow">Stay in the Loop</span>
+            <h2 class="ne-newsletter-heading">Get School Updates Delivered to Your Inbox</h2>
+            <p class="ne-newsletter-subtext">Term newsletters, event invitations, academic updates, and school announcements — all in one place. No spam, ever.</p>
+          </div>
+
+          <form class="ne-newsletter-form" id="ne-newsletter-form" aria-label="Newsletter sign-up form">
+            <div class="ne-newsletter-row">
+              <label for="ne-nl-email" class="sr-only">Your email address</label>
+              <input
+                type="email"
+                id="ne-nl-email"
+                name="email"
+                class="ne-nl-input"
+                placeholder="Your email address"
+                aria-label="Email address"
+                required
+              />
+              <button type="submit" class="btn-primary ne-nl-btn">
+                Subscribe
+                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true"><path d="M2 7.5h11M9 3.5l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <p class="ne-nl-note">No spam, ever. Unsubscribe at any time.</p>
+          </form>
+
+          <div class="ne-newsletter-success" id="ne-newsletter-success" hidden>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2D7A56"/><path d="M5.5 10.5l3 3 6-6.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>You're subscribed! Thank you for joining our community.</span>
+          </div>
+
+          <div class="ne-nl-benefits">
+            <div class="ne-nl-benefit">
+              <span class="ne-nl-benefit-icon" aria-hidden="true">📅</span>
+              <span>Term Newsletters</span>
+            </div>
+            <div class="ne-nl-benefit">
+              <span class="ne-nl-benefit-icon" aria-hidden="true">📣</span>
+              <span>Event Invitations</span>
+            </div>
+            <div class="ne-nl-benefit">
+              <span class="ne-nl-benefit-icon" aria-hidden="true">🏆</span>
+              <span>Achievement Announcements</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SECTION 10 — FOOTER  (Bucket A — exact copy from index.html)
+  ══════════════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- ── Column 1 — Brand ──────────────────────────────────── -->
+        <div class="footer-col">
+          <div class="footer-brand-logo">
+            <div class="footer-logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+                <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+                <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="footer-logo-text">
+              <span class="footer-logo-name">Mountain Crest</span>
+              <span class="footer-logo-sub">Schools</span>
+            </div>
+          </div>
+
+          <p class="footer-tagline">"Excellence in Education, Character in Life"</p>
+
+          <p class="footer-mission">
+            A model primary and secondary school in Owerri, Imo State, delivering
+            dual Nigerian and Cambridge International education since 2010.
+            <!-- [REPLACE founding year if different] -->
+          </p>
+
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="footer-social-link" aria-label="Facebook"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5 3.66 9.13 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.45 2.91h-2.33V22c4.78-.81 8.44-4.94 8.44-9.94Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C18.4 5.2 12 5.2 12 5.2s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7Z"/>
+                <path d="M10 9.6v4.8l4.2-2.4Z" fill="#1A4B6E" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter / X"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.5 3h3l-6.6 7.6L21.5 21h-5.8l-4.5-6-5.2 6H2.9l7.1-8.1L2.2 3h5.9l4.1 5.5L17.5 3Zm-2 16h1.7L8.6 5h-1.8l8.7 14Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18.1H5.7V9.7h2.6v8.4ZM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.1 9.5h-2.6v-4.1c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v4h-2.6s.1-6.8 0-7.5h2.6v1.1c.3-.5 1-1.3 2.3-1.3 1.7 0 3 1.1 3 3.4v4.3Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Column 2 — Quick Links ────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Quick Links</h3>
+          <nav aria-label="Footer navigation">
+            <div class="footer-links">
+              <a href="index.html"      class="footer-link">Home</a>
+              <a href="about.html"      class="footer-link">About Us</a>
+              <a href="academics.html"  class="footer-link">Academics</a>
+              <a href="admissions.html" class="footer-link">Admissions</a>
+              <a href="facilities.html" class="footer-link">Facilities</a>
+              <a href="news-events.html" class="footer-link">News &amp; Events</a>
+              <a href="contact.html"    class="footer-link">Contact Us</a>
+              <a href="careers.html"    class="footer-link">Careers</a>
+            </div>
+          </nav>
+        </div>
+
+        <!-- ── Column 3 — Contact ────────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Get in Touch</h3>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>
+              Mountain Crest Schools<br>
+              [Street Address], Owerri,<br>
+              Imo State, Nigeria
+              <!-- [REPLACE with real street address] -->
+            </span>
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+            </svg>
+            <a href="tel:+2348000000000">+234 800 000 0000</a><!-- [REPLACE] -->
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M22 6 12 13 2 6"/>
+            </svg>
+            <a href="mailto:info@mountaincrestschools.ng">info@mountaincrestschools.ng</a><!-- [REPLACE] -->
+          </div>
+
+          <a href="https://maps.google.com" class="footer-map-link" target="_blank" rel="noopener"><!-- [REPLACE] -->
+            View on Google Maps
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- ── Column 4 — Newsletter ─────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Stay Informed</h3>
+          <p class="footer-newsletter-text">
+            Get the latest news, events and admissions updates delivered
+            straight to your inbox.
+          </p>
+
+          <form class="footer-newsletter-form" id="footer-newsletter-form" aria-label="Newsletter signup">
+            <input
+              type="email"
+              class="footer-newsletter-input"
+              id="footer-newsletter-email"
+              placeholder="Your email address"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+          </form>
+
+          <div class="footer-newsletter-success" id="footer-newsletter-success">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Thank you — you're subscribed!</span>
+          </div>
+
+          <p class="footer-newsletter-note">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
+        </div>
+
+      </div><!-- end .footer-grid -->
+    </div>
+
+    <!-- ── Bottom bar ────────────────────────────────────────────── -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">
+          © 2026 Mountain Crest Schools. All rights reserved.
+        </p>
+        <div class="footer-legal-links">
+          <a href="/privacy" class="footer-legal-link">Privacy Policy</a>
+          <a href="/terms"   class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js" defer></script>
+</body>
+</html>

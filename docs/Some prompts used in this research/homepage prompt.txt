@@ -1,0 +1,155 @@
+Design a premium, mobile-first homepage for Mountain Crest Schools — a model primary and secondary school located in Owerri, Imo State, Nigeria, targeting a national audience. The school is a new brand with no existing logo — brand identity must be created from scratch alongside the homepage.
+
+═══════════════════════════════
+BRAND IDENTITY (design from scratch)
+═══════════════════════════════
+School name: Mountain Crest Schools
+Tagline: "Excellence in Education, Character in Life"
+
+LOGO CONCEPT
+Mark: A stylised mountain peak icon inside a rounded square shield shape. The mountain references the school name and symbolises aspiration, elevation, and achievement. The shield signals institution, prestige, and protection. Keep the mark clean and geometric — works at favicon size (16px) and large signage.
+Wordmark: "Mountain Crest" in Cormorant Garamond Bold, "Schools" in Inter Medium tracked at 0.2em, set below or beside the mark.
+Colours: Navy mark background with Gold peak, or Gold mark on Navy — provide both versions (light and dark background variants).
+The logo must work on: navy background (nav/footer), white background (letterhead/cards), and embroidered on dark fabric (uniform badge).
+
+═══════════════════════════════
+COLOR SYSTEM
+═══════════════════════════════
+Primary — Deep Navy: #1A4B6E (nav, headings, footer, primary buttons, logo background)
+Accent — Warm Gold: #C9A84C (CTA buttons, stat numbers, hover states, logo peak, decorative dividers, eyebrow labels)
+Secondary — Forest Green: #2D7A56 (icon badge backgrounds, boarding/campus section accents, success indicators)
+Background Alt — Off-white: #F5F5F0 (alternating section backgrounds: About, Facilities, News)
+Dark contrast — Charcoal: #1C1C1C (statistics counter section background only)
+White: #FFFFFF (card backgrounds, hero text, ghost button text)
+
+All text must meet WCAG AA contrast minimum. Gold (#C9A84C) used on navy backgrounds only — never gold text on white (insufficient contrast).
+
+═══════════════════════════════
+TYPOGRAPHY
+═══════════════════════════════
+Display face: Cormorant Garamond (Google Fonts) — H1, H2, H3 headings. Prestigious, elegant serif that signals academic tradition. Load weights: 300 (Light), 400 (Regular), 600 (SemiBold).
+Body face: Inter (Google Fonts) — all body copy, nav links, buttons, labels, captions. Load weights: 400, 500, 600.
+Eyebrow labels: Inter 600, 11px, uppercase, letter-spacing 0.12em, Gold colour (#C9A84C).
+
+Type scale (desktop):
+H1: Cormorant Garamond 300, 68px, line-height 1.1, letter-spacing -0.01em
+H2: Cormorant Garamond 400, 46px, line-height 1.2
+H3: Cormorant Garamond 400, 28px, line-height 1.3
+Body: Inter 400, 16px, line-height 1.75
+Small/caption: Inter 400, 13px, line-height 1.6
+Button: Inter 600, 14px, letter-spacing 0.04em
+
+Mobile scale: H1 → 38px, H2 → 30px, H3 → 22px. Body unchanged.
+
+═══════════════════════════════
+LAYOUT PRINCIPLES
+═══════════════════════════════
+Full-bleed editorial layout with alternating two-column (Z-pattern) and card grid sections. Max content width: 1200px centred. Section vertical padding: 96px desktop, 64px tablet, 48px mobile. Sticky navigation persists on scroll. Mobile-first responsive breakpoints: 375px, 768px, 1024px, 1200px.
+
+Visual rhythm: alternate section backgrounds — White → Off-white → White → Charcoal (stats) → White → Off-white → Navy (CTA) → Navy (footer). Never two identical backgrounds adjacent.
+
+═══════════════════════════════
+TONE OF VOICE
+═══════════════════════════════
+Balanced: authoritative but warm, prestigious but approachable. Centre the child and their future in every headline. Use strong active verbs (Nurturing, Shaping, Equipping, Building). Speak to parents as intelligent decision-makers. Avoid cold corporate language and avoid empty superlatives without proof.
+
+═══════════════════════════════
+HOMEPAGE SECTIONS (top to bottom)
+═══════════════════════════════
+
+1. STICKY NAVIGATION BAR
+Fixed top. Background: Navy #1A4B6E with subtle bottom border in gold at 30% opacity. Left: Mountain Crest Schools logo (mark + wordmark) in white/gold. Centre: nav links — Home · About · Academics · Facilities · News & Events · Admissions · Contact — in white Inter 14px 500 weight. Gold underline slide-in on hover. Right: "Enrol Now" CTA button — gold background, navy text, Inter 600 14px, 40px height, 20px border-radius, 2px hover lift. On scroll past hero: nav background transitions from transparent to solid navy with smooth 0.3s transition. Mobile (768px and below): hamburger icon (3 lines, white) that opens a full-screen navy overlay menu with all links stacked vertically, gold CTA at bottom.
+
+2. HERO SECTION (100vh, full-bleed)
+Background: High-quality stock photo — aerial/wide shot of a lush green school campus with modern buildings, green trees, and open grounds suggesting a serene, well-resourced environment. [PLACEHOLDER — swap for real campus drone footage or photography at launch]. Dark gradient overlay: linear-gradient from rgba(10,30,50,0.2) top to rgba(10,30,50,0.72) bottom.
+
+Content (vertically centred, left-aligned on desktop, centred on mobile):
+— Eyebrow label: "OWERRI'S PREMIER MODEL SCHOOL" in gold Inter uppercase tracked
+— H1 headline (Cormorant Garamond 300, white): "Shaping Brilliant Minds, Building Exceptional Lives"
+— Subheadline (Inter 18px, white 85% opacity, max-width 560px): "From Primary through Secondary — Mountain Crest Schools offers a world-class dual-curriculum education in a safe, inspiring campus environment in Owerri, Imo State."
+— CTA row: Primary button — gold background, navy text, "Enrol Your Child Today" · Ghost button — white border, white text, "Explore Our School"
+— Stat strip at bottom of hero: frosted glass pill (backdrop-filter blur, white 12% opacity background), 3 stats separated by thin gold dividers: "Est. 2010 [REPLACE] · 800+ Students [REPLACE] · 95%+ Pass Rate [REPLACE]" — Inter 500 14px white.
+
+3. VALUE PROPOSITIONS STRIP
+White background, 56px vertical padding. Horizontal strip of 4 equal columns separated by thin gold vertical dividers (desktop). Each item: Forest Green circle icon background (48px, border-radius 50%), white icon inside, Inter 600 15px navy label below, Inter 400 13px muted description below that.
+Items:
+— Academic Excellence: "Dual Nigerian & British curriculum"
+— Boarding Available: "Safe, supervised residential facility"
+— STEM & Innovation: "Fully equipped science & ICT labs"
+— Holistic Development: "Arts, music, sports & character"
+On mobile: 2×2 grid, no dividers.
+
+4. ABOUT / WELCOME (two-column, Z-pattern)
+Off-white background (#F5F5F0). Left column (55% desktop): Gold eyebrow label "OUR STORY", H2 in Cormorant Garamond navy "A School Built on Purpose, Not Compromise", body copy (Inter 16px charcoal, 3 short paragraphs): "Mountain Crest Schools was founded with a single conviction: that every child deserves an education that challenges the mind and nurtures the character. Located in the heart of Owerri, Imo State, we offer both the Nigerian national curriculum (WAEC/NECO) and the British Cambridge IGCSE pathway — giving every family the flexibility to choose the future their child deserves. Our campus is a place of small classes, qualified teachers, and genuine community. [PLACEHOLDER — expand with school's founding story when available]." Below copy: "Discover Our Story →" text link in gold with arrow. Right column (45%): Principal welcome card — white card, navy left border stripe (4px), navy rounded corners. Inside: circular avatar with initials "AO" in gold on navy (placeholder — swap for real photo), Inter 600 15px "Mrs. A. Okafor [REPLACE WITH REAL NAME]", Inter 400 13px muted "Founder & Principal", italic Cormorant Garamond 20px navy blockquote: "We don't just prepare students for examinations — we prepare them for life." Gold large open-quote mark (96px, opacity 0.06) as decorative background element. Scroll-triggered fade-up animation on both columns (translateY 28px → 0, opacity 0 → 1, 0.55s ease, staggered 0.15s between columns).
+
+5. ACADEMICS OVERVIEW (4-column card grid)
+White background. Section heading centred: eyebrow "WHAT WE OFFER", H2 "Two Curricula. One Exceptional Education." Four equal cards:
+Card 1 — Nigerian Curriculum: book icon, "WAEC & NECO Pathway", "Rigorous preparation for WAEC and NECO examinations with experienced Nigerian curriculum teachers."
+Card 2 — British Curriculum: globe icon, "Cambridge IGCSE Pathway", "Internationally recognised British curriculum opening doors to universities worldwide."
+Card 3 — STEM & Innovation: flask icon, "Science, Tech & Mathematics", "Fully equipped science labs and ICT centre with hands-on learning from Primary level."
+Card 4 — Arts, Sports & Character: star icon, "Holistic Co-curricular", "Music, visual arts, sports, and leadership programmes that develop the whole child."
+Each card: white background, 0.5px navy border, 12px border-radius, top Forest Green icon circle (48px), Inter 700 16px navy title, Inter 400 14px charcoal description, "Learn More →" in gold at bottom. Hover: card lifts 4px (box-shadow), gold 3px top border accent slides in, 0.25s ease.
+
+6. FACILITIES SHOWCASE (tab gallery)
+Off-white background. Section heading centred: eyebrow "OUR CAMPUS", H2 "Purpose-Built Spaces for Every Aspiration."
+Tab switcher (pill tabs): Classrooms · Science & Tech Labs · Sports Complex · Library · ICT Centre · Boarding House · Dining Hall · Arts & Music Studio. Active tab: navy background, white text. Inactive: white background, navy text, gold hover.
+Below tabs: large featured image (16:9, border-radius 12px, max-width 960px centred) with caption overlay (dark gradient bottom strip): image title and 1-line description. [PLACEHOLDER — all 8 tabs use relevant stock photos from Unsplash/Pexels; art direction: modern, bright, Nigerian school context when possible. Swap for real campus photos at launch.] Smooth crossfade transition (0.3s) between tab images.
+
+7. KEY STATISTICS (dark contrast section)
+Full-width Deep Charcoal (#1C1C1C) background. Subtle diagonal gold line watermark texture at 3% opacity. 4 metric cards in a horizontal row (2×2 on mobile):
+— Year Founded: "2010 [REPLACE]" · label: "Years of Excellence"
+— Students Enrolled: "800+ [REPLACE]" · label: "Students on Campus"
+— Exam Pass Rate: "95%+ [REPLACE]" · label: "WAEC/IGCSE Pass Rate"
+— Teaching Staff: "60+ [REPLACE]" · label: "Qualified Educators"
+Each card: Cormorant Garamond 600 60px gold number, Inter 400 14px white label below, thin gold bottom border. Thin gold vertical dividers between cards on desktop. Count-up animation (0 → final value over 1.8s ease-out) triggers once on scroll entry into viewport using IntersectionObserver.
+
+8. TESTIMONIALS (carousel)
+White background. Section heading centred: eyebrow "WHAT PARENTS SAY", H2 "Trusted by Families Across Nigeria."
+Auto-rotating carousel (4s interval). Each slide: centred quote card (max-width 700px), large decorative open-quote in Cormorant Garamond 200px gold at 6% opacity behind text, italic Cormorant Garamond 22px navy quote text, below: avatar circle (placeholder initials in gold-on-navy), Inter 600 15px navy name, Inter 400 13px muted "Parent · JSS2 · Owerri". Five dot indicators below (navy filled = active, gold ring = inactive). Manual prev/next arrows (ghost circles). [PLACEHOLDER testimonials — 5 sample parent quotes to be replaced with real testimonials at launch.]
+
+9. NEWS & EVENTS (3-column card grid)
+Off-white background. Section heading row: H2 left "Latest News & Events", "View All →" gold link right-aligned same row.
+Three article cards (equal columns, 16px gap): each card has thumbnail image (16:9, border-radius 8px top, overflow hidden — stock photo placeholder), gold date pill badge top-left on image ("15 Jun 2026"), white card body: Inter 700 15px navy title (2 lines max), Inter 400 13px charcoal excerpt (3 lines max, ellipsis overflow), "Read More →" gold link at bottom. Hover: thumbnail image scales to 1.04 (overflow hidden), card lifts 3px. [PLACEHOLDER — 3 sample news items; real CMS-driven content replaces at launch.]
+
+10. ADMISSIONS CTA BANNER
+Full-width Navy (#1A4B6E) background. Subtle diagonal gold line watermark at 4% opacity. Centred content: eyebrow "JOIN OUR COMMUNITY" in gold, H2 in Cormorant Garamond white (48px): "Begin Your Child's Journey at Mountain Crest", body Inter 16px white 80% opacity (max 520px): "Admissions are open for the 2025/2026 academic session. Spaces are limited — secure your child's place today." Two CTAs side by side: Gold filled button "Apply Now →" + White ghost button "Book a School Tour". On mobile: stack vertically, both full-width.
+
+11. FOOTER (4-column)
+Deep Navy (#1A4B6E) background. Top: thin gold divider line. 4-column grid (single column on mobile with accordion expand):
+Col 1 — Brand: Logo mark + wordmark in white/gold, tagline in white 60% opacity, brief one-sentence mission. Social icons row: Facebook · Instagram · YouTube · Twitter/X · LinkedIn — white icons 20px, gold colour on hover, 8px gap.
+Col 2 — Quick Links: Inter 500 14px white heading "Quick Links", list of nav pages in Inter 400 13px white 70% opacity, gold on hover, 8px line spacing.
+Col 3 — Contact: "Get in Touch" heading, address: "Mountain Crest Schools, [Street Address], Owerri, Imo State, Nigeria [REPLACE]", phone, email — each with small gold icon prefix. Google Maps link in gold.
+Col 4 — Newsletter: "Stay Informed" heading, 1-line body copy, email input field (white border on navy, white placeholder text) + "Subscribe" gold button stacked below. Spam protection note in 11px muted text.
+Bottom bar: 1px gold divider at 20% opacity, copyright "© 2026 Mountain Crest Schools. All rights reserved." centred, Inter 12px white 50% opacity. Privacy Policy · Terms links right-aligned.
+
+═══════════════════════════════
+ANIMATIONS & INTERACTIONS
+═══════════════════════════════
+Scroll-triggered entrance: all sections use IntersectionObserver — translateY(28px) → translateY(0), opacity 0 → 1, duration 0.55s ease. Stagger child elements 0.1s apart within each section.
+Nav: transparent with white logo in hero zone → solid navy on scroll past 80% of hero height, 0.3s transition.
+Buttons: hover scale 1.02 + 2px lift, active scale 0.98. All transitions 0.2s ease.
+Cards: hover lift 4px box-shadow + gold top accent border, 0.25s ease.
+Count-up: IntersectionObserver fires once, 0→value over 1.8s easeOut, integer rounding.
+Tabs (facilities): crossfade 0.3s between images.
+Carousel: CSS transform slide or fade, auto 4s, pause on hover, manual dots and arrows.
+Prefers-reduced-motion: wrap all animations in @media (prefers-reduced-motion: no-preference).
+
+═══════════════════════════════
+RESPONSIVE BEHAVIOUR
+═══════════════════════════════
+Mobile-first. Nav collapses at 768px to hamburger. Hero text left→centre aligned. Two-column sections stack (about, principal card full width). Card grids: 4-col→2-col→1-col. Stats strip: 4-col→2×2. Footer: 4-col→1-col accordion. All font sizes scale as specified. Touch targets minimum 44px. No horizontal overflow at any breakpoint.
+
+═══════════════════════════════
+OUTPUT SPECIFICATION
+═══════════════════════════════
+Semantic HTML5. Vanilla CSS with custom properties (--color-navy, --color-gold, --color-green, --color-offwhite, --color-charcoal defined on :root). Minimal vanilla JS only (no jQuery, no heavy frameworks) for: sticky nav behaviour, mobile menu toggle, facilities tab switcher, testimonial carousel, count-up animation, scroll-triggered entrance animations. All [REPLACE] and [PLACEHOLDER] items clearly commented in the HTML. WCAG AA accessibility: semantic headings hierarchy, ARIA labels on interactive elements, keyboard navigable carousel and tabs, alt text on all images, visible focus rings. SEO: proper H1–H6 hierarchy, meta description targeting "best school in Owerri Imo State", Open Graph tags.
+
+
+
+
+==================
+Great design here. But, the texts on the hero section, especially the brown ones are somehow hard to read or to say, blurry. It seems a situation of low contrast or a kind of visual noise / interference between the texts and the background color. Can you do something to improve on it?
+
+Also, the nav, I think the nav should have a different background colour of its own in order to make the white nav links stand out well.
+
+==============================

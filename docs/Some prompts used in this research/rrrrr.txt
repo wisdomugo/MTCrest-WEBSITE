@@ -1,0 +1,24 @@
+There is a csv file uploaded onto this claude project, it contains a response from an online google form questionnaire filled by the client of this website development project.
+The client's response on that csv file contains a field where she chose specific features she wants the website to have but she was told that some features won't exist as a web page on their own but rather exist as a feature on one or more of the main pages.
+I want you to analyze it and suggest the specific web pages that this website should have. The homepage UI has been built and developed already. Also list out those features you consider shouldn't exist as separate webpages on their own.
+
+Do it and let me review them. After which we will make a document containing the list of the pages and upload to the project knowledge folder.
+
+
+
+=================
+The project document with filename - Mountain_Crest_Schools_Website_Page_Structure.docx contains a table with list of web pages to be built. We are going to be taking them one by one and the next on the list is the About Us page. Let us build and craft the UI/UX structure for the About Us page of a modern model primary and secondary school brand called Mountain Crest Schools.
+
+Extract relevant data about the school, the objectives and aims of building the website, as well as the design taste from the csv file uploaded as part of the project document, it is a response gathered from the client using an online google form.
+
+What I actually want now is a draft plan of how the About US page should be. What contents should suitably be on the in it and what specific UI components should perfectly fit each content.
+
+Considering the niche, the choices on the csv file and the mountain_crest_homepage_design_plan.docx file (the design plan generated for the already-done home page which should serve as a sample), I want you to come up with an artifact as well as a downloadable document version of same containing the following:
+1. the [nPage sections
+2. Design choices
+3. The full prompt
+
+Note also that typography choice, color system and few other such things should be consistent across all pages so you just need to reference and adopt the choices of such made for the homepage from the mountain_crest_homepage_design_plan file.
+
+If there are more crucial descriptions or pieces of information that is not in the csv file which you could not either pick up from any of the uploaded knowledge documents, please kindly ask me questions so I can provide clarifying answers until we get a perfect design plan and full prompt that can generate the perfect About Us page needed for the school.
+=====================

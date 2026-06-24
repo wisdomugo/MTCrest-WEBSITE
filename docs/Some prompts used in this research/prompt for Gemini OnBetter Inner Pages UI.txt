@@ -1,0 +1,10 @@
+An about us page of a school website with the following as proposed contents of the page. The school website has the home page built already which has a styles.css file with css rules that should be adopted while building the other pages. Also, more of what should be adopted from the design of the home page are - the typography, color scheme, header and footer design and some more. The homepage file is attached here as the index.html file. The css rules attached as the styles.css file. The home page design plan document is attached as the mountain_crest_homepage_design_plan.docx wherein you will find the typography, color scheme, brand voice, etc that you might need to adopt.
+
+The tool I was using to build this web pages did relatively well in the home page design, but I found out, not even about the tool I am using only, but generally, it is usually not easy to design UI of inner pages of a website that appears as sweet, with perfectly harmonized attractive layout structure as it is with designing homepages. What I am trying to say is that it seems that designers, both humans and machines get to exhaust their conceptualization ability to create nice design ideas and concepts when it is time to start building inner pages of a website.
+
+How can this be solved, especially with such AI tools as you? Give hints on crafting great UI concepts, beffitting UI components for specific proposed web page contents, various layout styles and what contents they are most appropriate for, in what specific conditions and scenarios. Considering also the brand being built for, the brand voice and brand existing style.
+
+Then we use this website's about us page as a case study to start solving this challenge.
+
+If you have questions or there are some missing details you need in order to successfully venture into researching to find the solution to this problem, please ask me so I can bring clarifying answers to the best of my ability.
+Feel free to brainstorm together with me as we try find solution to this such that I will end up being an expert in prompting AI for UI/UX designs.

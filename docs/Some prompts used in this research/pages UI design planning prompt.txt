@@ -1,0 +1,57 @@
+The project document with filename - Mountain_Crest_Schools_Website_Page_Structure.docx contains a table with list of web pages to be built.
+
+PAGES BUILT ALREADY
+1. Homepage
+2. About Us Page
+3. Academics Page
+
+Continue with the next on the list being Admissions.
+
+THE TASK:
+To build and craft the UI/UX structure for the Admissions page of a modern model primary and secondary school brand called Mountain Crest Schools.
+Extract relevant data about the school, the objectives and aims of building the website from the csv file uploaded as part of the project document, it is a response gathered from the client using an online google form.
+Produce a draft plan of how the page should be, what contents should suitably be in it and what specific UI components should perfectly fit each content.
+Considering the niche and the choices on the csv file, I want you to come up with an artifact as well as a downloadable document version of same containing the following:
+1. the Admissions Page sections
+2. Design choices
+3. The full prompt to develop the page frontend
+
+SAMPLE OF DOWNLOADABLE DOCUMENT I WANT IS: The mountain_crest_homepage_design_plan.docx file (the design plan generated for the already-done home page)
+Also draw inspiration from the about us page designed and developed already. It is uploaded with file name - about.html
+
+Note also that typography choice, color system and few other such things should be consistent across all pages so you just need to reference and adopt the choices of such made for the homepage, the file is- mountain_crest_homepage_design_plan.
+
+If there are more crucial descriptions or pieces of information that is not in the csv file which you could not either pick up from any of the uploaded knowledge documents, please kindly ask me questions so I can provide clarifying answers until we get a perfect design plan and full prompt that can generate the perfect Admissions page needed for the school.
+
+
+======================
+
+
+The project document with filename - Mountain_Crest_Schools_Website_Page_Structure.docx contains a table with list of web pages to be built.
+
+PAGES BUILT ALREADY
+1. Homepage
+2. About Us Page
+3. Academics Page
+4. Admissions Page
+5. Facilities Page
+6. News & Events Page
+
+Continue with the next on the list being Contacts.
+
+THE TASK:
+To build and craft the UI/UX structure for the Contacts page of a modern model primary and secondary school brand called Mountain Crest Schools.
+Extract relevant data about the school, the objectives and aims of building the website from the csv file uploaded as part of the project document, it is a response gathered from the client using an online google form.
+Produce a draft plan of how the page should be, what contents should suitably be in it and what specific UI components should perfectly fit each content.
+Considering the niche and the choices on the csv file, I want you to come up with an artifact as well as a downloadable document version of same containing the following:
+1. the Contacts Page Sections
+2. Design choices
+3. The full prompt to develop the page frontend
+
+SAMPLE OF DOWNLOADABLE DOCUMENT I WANT IS: The mountain_crest_homepage_design_plan.docx file (the design plan generated for the already-done home page)
+
+Note also that typography choice, color system and few other such things should be consistent across all pages so you just need to reference and adopt the choices of such made for the homepage, the file is- mountain_crest_homepage_design_plan.
+
+If there are more crucial descriptions or pieces of information that is not in the csv file which you could not either pick up from any of the uploaded knowledge documents, please kindly ask me questions so I can provide clarifying answers until we get a perfect design plan and full prompt that can generate the perfect Contacts page needed for the school.
+
+Note: acccording to the skill.md file, you are to reference and build upon an existing styles.css file and an index.js file, but the updated version of those files now are styles6.css and index6.js respectively. So they are the ones you continue building from. 

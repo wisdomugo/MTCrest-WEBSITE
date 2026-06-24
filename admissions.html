@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apply to Mountain Crest Schools — Owerri's premier model school. Explore admissions requirements, the application process, fees, and start your inquiry today." />
+  <title>Admissions — Mountain Crest Schools</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Admissions — Mountain Crest Schools" />
+  <meta property="og:description" content="Apply to Mountain Crest Schools — Owerri's premier model school offering dual Nigerian and Cambridge IGCSE curriculum from Nursery to Senior Secondary." />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+
+  <!-- ============================================================
+       SECTION 1 — NAVIGATION (Bucket A — exact reuse from index.html)
+       Internal links resolved for a sub-page: Home → index.html,
+       About → about.html, Academics → academics.html, Admissions →
+       admissions.html (active). Facilities/Contact stay as #
+       placeholders — not yet built, matching the established
+       convention from about.html.
+  ============================================================ -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="nav-logo" aria-label="Mountain Crest Schools — Home">
+        <div class="nav-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+            <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+            <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Mountain Crest</span>
+          <span class="nav-logo-sub">Schools</span>
+        </div>
+      </a>
+
+      <nav role="navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html"       class="nav-link">Home</a></li>
+          <li><a href="about.html"       class="nav-link">About</a></li>
+          <li><a href="academics.html"   class="nav-link">Academics</a></li>
+          <li><a href="admissions.html"  class="nav-link active" aria-current="page">Admissions</a></li>
+          <li><a href="facilities.html"  class="nav-link">Facilities</a></li>
+          <li><a href="news-events.html" class="nav-link">News &amp; Events</a></li>
+          <li><a href="contact.html"     class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="admissions.html#apply" class="btn-nav-enrol u-pill u-pill--gold">Enrol Now</a>
+        <button class="nav-hamburger" id="nav-hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu (Bucket A — exact reuse, links adapted as above) -->
+  <div class="mobile-menu" id="mobile-menu"
+       role="dialog" aria-modal="true" aria-label="Navigation menu" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html"       class="mobile-nav-link" onclick="closeMenu()">Home</a></li>
+        <li><a href="about.html"       class="mobile-nav-link" onclick="closeMenu()">About</a></li>
+        <li><a href="academics.html"   class="mobile-nav-link" onclick="closeMenu()">Academics</a></li>
+        <li><a href="admissions.html"  class="mobile-nav-link active" onclick="closeMenu()">Admissions</a></li>
+        <li><a href="facilities.html"  class="mobile-nav-link" onclick="closeMenu()">Facilities</a></li>
+        <li><a href="news-events.html" class="mobile-nav-link" onclick="closeMenu()">News &amp; Events</a></li>
+        <li><a href="contact.html"     class="mobile-nav-link" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="admissions.html#apply" class="mobile-enrol-btn" onclick="closeMenu()">Enrol Your Child Today</a>
+      <div class="mobile-contact-info">
+        Owerri, Imo State, Nigeria<br>
+        <a href="tel:+2348000000000">+234 800 000 0000</a> <!-- REPLACE -->
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 2 — INTERIOR PAGE HERO (Bucket A — exact reuse of
+         .page-hero, established on About Us. No docked sidenav
+         underneath — content flows straight into the next section.)
+    ============================================================ -->
+    <section class="page-hero" aria-label="Admissions — page introduction">
+      <div class="page-hero-grid">
+
+        <div class="page-hero-copy">
+          <nav class="page-hero-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep">/</span>
+            <span class="current">Admissions</span>
+          </nav>
+
+          <h1 class="page-hero-h1">Begin Your Child's<br>Mountain Crest Journey</h1>
+
+          <p class="page-hero-sub">Two curricula. Four divisions. One application — start here.</p>
+        </div>
+
+        <div class="page-hero-visual">
+          <div class="page-hero-oval-frame">
+            <div class="page-hero-oval-img" role="img" aria-label="Prospective family visiting the Mountain Crest campus"></div>
+            <!-- [REPLACE] page-hero-oval-img background-image in styles.css with a real Mountain Crest campus photo -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3 — WHY MOUNTAIN CREST (Bucket B — utility-covered)
+         No docked sidenav on this page — see Admissions Design Plan.
+    ============================================================ -->
+    <section class="admissions-intro" id="why" aria-label="Why Mountain Crest">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">Why Mountain Crest</span>
+          <h2 class="u-section-heading">An Education Worth Choosing Deliberately</h2>
+        </div>
+
+        <!-- [PLACEHOLDER COPY] -->
+        <div class="about-intro-body reveal">
+          <p>Every family deserves to know exactly what they're choosing for their child. At Mountain Crest, that means a dual curriculum taught with equal rigour, small classes where every child is known by name, and a campus built for both safety and curiosity.</p>
+          <p>Whether you're considering Nursery or Senior Secondary, our Admissions Office is here to guide you through every step — from your first inquiry to your child's first day.</p>
+        </div>
+
+        <div class="core-values-row reveal" style="margin-top: var(--space-lg);">
+          <span class="u-pill u-pill--gold">Dual Curriculum</span>
+          <span class="u-pill u-pill--gold">Small Class Sizes</span>
+          <span class="u-pill u-pill--gold">Boarding Available</span>
+          <span class="u-pill u-pill--gold">Personalised Family Tours</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4 — ADMISSION PROCESS (Bucket C — new, .admission-stepper)
+         5-step stepper, shares gold-connector visual DNA with the
+         Academics journey stepper.
+    ============================================================ -->
+    <section class="admission-process" id="process" aria-label="Admission process">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">How It Works</span>
+          <h2 class="u-section-heading">Five Simple Steps to Enrollment</h2>
+        </div>
+
+        <div class="admission-stepper reveal">
+
+          <div class="admission-stage">
+            <div class="admission-stage-node">1</div>
+            <div class="admission-stage-name">Inquiry</div>
+            <div class="admission-stage-desc">Reach out or tour the campus; our Admissions Office helps you find the right division.</div>
+          </div>
+
+          <div class="admission-stage">
+            <div class="admission-stage-node">2</div>
+            <div class="admission-stage-name">Application &amp; Documents</div>
+            <!-- [PLACEHOLDER — confirm exact document list with the school] -->
+            <div class="admission-stage-desc">Submit the application form with birth certificate, passport photographs, and previous school records.</div>
+          </div>
+
+          <div class="admission-stage">
+            <div class="admission-stage-node">3</div>
+            <div class="admission-stage-name">Assessment &amp; Interview</div>
+            <!-- [PLACEHOLDER — confirm assessment format with the school] -->
+            <div class="admission-stage-desc">Your child completes an age-appropriate entrance assessment and a brief family interview.</div>
+          </div>
+
+          <div class="admission-stage">
+            <div class="admission-stage-node">4</div>
+            <div class="admission-stage-name">Offer of Admission</div>
+            <!-- [REPLACE — confirm real decision turnaround time] -->
+            <div class="admission-stage-desc">Successful applicants receive a formal offer outlining placement and next steps.</div>
+          </div>
+
+          <div class="admission-stage">
+            <div class="admission-stage-node">5</div>
+            <div class="admission-stage-name">Enrollment &amp; Orientation</div>
+            <!-- [PLACEHOLDER — confirm acceptance deposit terms] -->
+            <div class="admission-stage-desc">Confirm your child's place ahead of your chosen term and join our welcome orientation.</div>
+          </div>
+
+        </div>
+
+        <!-- [PLACEHOLDER — confirm the school's exact term calendar -->
+        <p class="admission-process-note reveal">Mountain Crest admits students at the start of each academic term. Apply ahead of your preferred term to secure a place.</p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5 — ENTRY REQUIREMENTS & AGE GUIDE
+         (Bucket A — exact reuse of .curriculum-compare table from
+         Academics; identical visual need, no new CSS required.)
+    ============================================================ -->
+    <section class="admissions-requirements" id="requirements" aria-label="Entry requirements by division">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">Who Can Apply</span>
+          <h2 class="u-section-heading">Find the Right Entry Point</h2>
+        </div>
+
+        <div class="curriculum-compare-wrap reveal">
+          <table class="curriculum-compare">
+            <caption>Entry Requirements by Division</caption>
+            <thead>
+              <tr>
+                <th scope="col">Division</th>
+                <th scope="col">Age Range</th>
+                <th scope="col">Entry Documents</th>
+                <th scope="col">Assessment Type</th>
+              </tr>
+            </thead>
+            <!-- [PLACEHOLDER — confirm exact documents/assessment with the school before publishing] -->
+            <tbody>
+              <tr>
+                <th scope="row">Early Years</th>
+                <td>Ages 3–6</td>
+                <td>Birth certificate, immunisation record</td>
+                <td>Informal play-based observation</td>
+              </tr>
+              <tr>
+                <th scope="row">Primary School</th>
+                <td>Ages 6–12</td>
+                <td>Birth certificate, previous school report</td>
+                <td>Literacy &amp; numeracy screening</td>
+              </tr>
+              <tr>
+                <th scope="row">Junior Secondary</th>
+                <td>Ages 12–15</td>
+                <td>Birth certificate, transcript, transfer letter</td>
+                <td>Written entrance assessment</td>
+              </tr>
+              <tr>
+                <th scope="row">Senior Secondary</th>
+                <td>Ages 15–18</td>
+                <td>Birth certificate, BECE/transcript, transfer letter</td>
+                <td>Written assessment &amp; interview</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- [PLACEHOLDER — confirm transfer policy wording with the school] -->
+        <p class="requirements-note reveal">Transferring from another school? We accept applications at every division, subject to space and term timing.</p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6 — TUITION & FEES (Bucket B — utility-covered,
+         reuses .vm-card verbatim from About Us)
+    ============================================================ -->
+    <section class="admissions-fees" id="fees" aria-label="Tuition and fees">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">Investing in Your Child</span>
+          <h2 class="u-section-heading">Tuition &amp; Fees</h2>
+        </div>
+
+        <div class="fee-panel reveal">
+          <div class="vm-card">
+            <div class="vm-card-eyebrow">What's Included</div>
+            <!-- [PLACEHOLDER — confirm exact inclusions with the school -->
+            <p class="vm-card-text">Tuition varies by division and is provided directly to families at inquiry, alongside a full breakdown of what's included. As a guide, fees typically cover:</p>
+            <ul class="fee-includes">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Tuition &amp; instructional materials
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Feeding (day &amp; boarding students) <!-- [PLACEHOLDER — confirm scope -->
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Extracurricular &amp; co-curricular access
+              </li>
+            </ul>
+            <div class="fee-panel-cta">
+              <a href="#apply" class="btn-ghost">Request Fee Structure</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7 — BY THE NUMBERS (Bucket A — exact reuse of
+         .stats / .stat-card verbatim from index.html)
+    ============================================================ -->
+    <section class="stats" id="stats" aria-label="Mountain Crest Schools — Admissions at a glance">
+      <div class="container stats-inner">
+
+        <span class="stats-eyebrow u-eyebrow u-eyebrow--muted reveal">Admissions at a Glance</span>
+
+        <div class="stats-grid">
+
+          <div class="stat-card reveal" style="transition-delay:0s">
+            <div class="stat-card-number" data-target="2" data-suffix="" data-mode="countup" aria-label="2 curricula offered">0</div>
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Curricula Offered</div>
+            <div class="stat-card-desc">WAEC/NECO and Cambridge IGCSE, side by side</div>
+          </div>
+
+          <div class="stat-card reveal" style="transition-delay:0.1s">
+            <div class="stat-card-number" data-target="4" data-suffix="" data-mode="countup" aria-label="4 divisions, one campus">0</div>
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Divisions, One Campus</div>
+            <div class="stat-card-desc">Early Years through Senior Secondary</div>
+          </div>
+
+          <div class="stat-card reveal" style="transition-delay:0.2s">
+            <!-- [PLACEHOLDER — confirm if a 3-term intake calendar applies -->
+            <div class="stat-card-number" data-target="3" data-suffix="" data-mode="countup" aria-label="3 intake windows per year">0</div>
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Intake Windows Per Year</div>
+            <div class="stat-card-desc">Term-based admissions, not rolling</div>
+          </div>
+
+          <div class="stat-card reveal" style="transition-delay:0.3s">
+            <!-- [REPLACE — confirm real average decision turnaround -->
+            <div class="stat-card-number" data-target="14" data-suffix="d" data-mode="countup" aria-label="14 day average decision time">0</div>
+            <div class="stat-card-pip"></div>
+            <div class="stat-card-label">Average Decision Time</div>
+            <div class="stat-card-desc">Roughly 14 days from application to offer</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8 — APPLY NOW: ADMISSIONS INQUIRY FORM
+         (Bucket C — new, .admissions-form. The page's principal new
+         build. Frontend markup only — submission is a placeholder
+         hook, same documented pattern as the homepage newsletter
+         form in index.js.)
+    ============================================================ -->
+    <section class="admissions-apply" id="apply" aria-label="Admissions inquiry form">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">Start Your Application</span>
+          <h2 class="u-section-heading">Apply to Mountain Crest</h2>
+        </div>
+
+        <div class="admissions-apply-grid reveal">
+
+          <!-- ── Context panel ─────────────────────────────────── -->
+          <div class="af-context">
+            <h3 class="af-context-heading">What Happens Next</h3>
+            <div class="af-steps-recap">
+              <div class="af-steps-recap-item">
+                <span class="af-steps-recap-num">1</span>
+                <span>Our Admissions Office reviews your inquiry and reaches out to discuss the right division for your child.</span>
+              </div>
+              <div class="af-steps-recap-item">
+                <span class="af-steps-recap-num">2</span>
+                <span>We'll guide you through submitting the full application and required documents.</span>
+              </div>
+            </div>
+
+            <div class="af-contact-card">
+              <div class="af-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/></svg>
+                <a href="tel:+2348000000000">+234 800 000 0000</a> <!-- REPLACE -->
+              </div>
+              <div class="af-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6 12 13 2 6"/></svg>
+                <a href="mailto:admissions@mountaincrestschools.ng">admissions@mountaincrestschools.ng</a> <!-- REPLACE -->
+              </div>
+              <div class="af-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.57L3 20l1.07-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+                <a href="https://wa.me/2348000000000" target="_blank" rel="noopener">WhatsApp the Admissions Office</a> <!-- REPLACE -->
+              </div>
+            </div>
+
+            <!-- [PLACEHOLDER — confirm real response-time SLA -->
+            <p class="af-response-note">We typically respond to inquiries within 24–48 hours.</p>
+          </div>
+
+          <!-- ── The form ──────────────────────────────────────── -->
+          <!-- Frontend only — no backend wired yet. index.js shows a
+               success message and resets the form, the same demo
+               pattern used by the footer newsletter form.
+               [PLACEHOLDER — wire to a real backend/email service before launch] -->
+          <form class="af-form" id="admissions-form" aria-label="Admissions inquiry form">
+
+            <div class="af-field">
+              <label for="af-parent-name">Parent / Guardian Full Name</label>
+              <input type="text" id="af-parent-name" name="parentName" placeholder="e.g. Mrs. Amaka Okafor" required />
+            </div>
+
+            <div class="af-row">
+              <div class="af-field">
+                <label for="af-email">Email Address</label>
+                <input type="email" id="af-email" name="email" placeholder="you@example.com" required />
+              </div>
+              <div class="af-field">
+                <label for="af-phone">Phone Number</label>
+                <input type="tel" id="af-phone" name="phone" placeholder="+234 800 000 0000" required />
+              </div>
+            </div>
+
+            <div class="af-row">
+              <div class="af-field">
+                <label for="af-child-name">Child's Full Name</label>
+                <input type="text" id="af-child-name" name="childName" required />
+              </div>
+              <div class="af-field">
+                <label for="af-child-dob">Child's Date of Birth</label>
+                <input type="date" id="af-child-dob" name="childDob" required />
+              </div>
+            </div>
+
+            <div class="af-row">
+              <div class="af-field">
+                <label for="af-division">Applying for Division</label>
+                <select id="af-division" name="division" required>
+                  <option value="" disabled selected>Select a division</option>
+                  <option value="early-years">Early Years (Ages 3–6)</option>
+                  <option value="primary">Primary School (Ages 6–12)</option>
+                  <option value="junior-secondary">Junior Secondary (Ages 12–15)</option>
+                  <option value="senior-secondary">Senior Secondary (Ages 15–18)</option>
+                </select>
+              </div>
+              <div class="af-field">
+                <label for="af-term">Preferred Term</label>
+                <!-- [PLACEHOLDER — confirm exact term months with the school -->
+                <select id="af-term" name="term" required>
+                  <option value="" disabled selected>Select a term</option>
+                  <option value="first-term">First Term</option>
+                  <option value="second-term">Second Term</option>
+                  <option value="third-term">Third Term</option>
+                  <option value="not-sure">Not Sure Yet</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="af-fieldset">
+              <legend>Curriculum Interest</legend>
+              <div class="af-radio-group">
+                <label class="af-radio-option">
+                  <input type="radio" name="curriculum" value="nigerian" required />
+                  Nigerian WAEC/NECO
+                </label>
+                <label class="af-radio-option">
+                  <input type="radio" name="curriculum" value="cambridge" />
+                  Cambridge IGCSE
+                </label>
+                <label class="af-radio-option">
+                  <input type="radio" name="curriculum" value="both" />
+                  Both / Undecided
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="af-field">
+              <label for="af-message">Additional Message <span style="font-weight:400; color:var(--mc-text-muted);">(optional)</span></label>
+              <textarea id="af-message" name="message" placeholder="Tell us anything that would help — questions, scheduling preferences, special requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary af-submit-btn">
+              Submit Inquiry
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <div class="af-success" id="af-success">
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Thank you — your inquiry has been received. Our Admissions Office will be in touch shortly.</span>
+            </div>
+
+            <p class="af-form-note">Your information is kept confidential and used only for admissions purposes.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9 — DOWNLOADS & POLICIES
+         (Bucket C — new, .download-grid / .download-card)
+    ============================================================ -->
+    <section class="admissions-downloads" id="downloads" aria-label="Admissions downloads and policies">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">Before You Apply</span>
+          <h2 class="u-section-heading">Forms &amp; Policies</h2>
+        </div>
+
+        <!-- [PLACEHOLDER — all files are admin-managed; link targets are
+             placeholders until real PDFs are provided -->
+        <div class="download-grid reveal">
+
+          <a href="#" class="download-card">
+            <div class="download-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <div class="download-card-body">
+              <div class="download-card-title">Admission Policy</div>
+              <div class="download-card-desc">Full admissions criteria &amp; procedure</div>
+            </div>
+            <div class="download-card-action" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 12l6 6 6-6"/></svg>
+            </div>
+          </a>
+
+          <a href="#" class="download-card">
+            <div class="download-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <div class="download-card-body">
+              <div class="download-card-title">Required Documents Checklist</div>
+              <div class="download-card-desc">Everything to prepare before applying</div>
+            </div>
+            <div class="download-card-action" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 12l6 6 6-6"/></svg>
+            </div>
+          </a>
+
+          <a href="#" class="download-card">
+            <div class="download-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <div class="download-card-body">
+              <div class="download-card-title">Code of Conduct &amp; Discipline Policy</div>
+              <div class="download-card-desc">Our standards for student behaviour</div>
+            </div>
+            <div class="download-card-action" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 12l6 6 6-6"/></svg>
+            </div>
+          </a>
+
+          <a href="#" class="download-card">
+            <div class="download-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <div class="download-card-body">
+              <div class="download-card-title">Uniform &amp; Supplies List</div>
+              <div class="download-card-desc">What your child will need on day one</div>
+            </div>
+            <div class="download-card-action" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 12l6 6 6-6"/></svg>
+            </div>
+          </a>
+
+          <a href="#" class="download-card">
+            <div class="download-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <div class="download-card-body">
+              <div class="download-card-title">School Calendar / Term Dates</div>
+              <!-- [PLACEHOLDER -->
+              <div class="download-card-desc">Key dates for the current session</div>
+            </div>
+            <div class="download-card-action" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 12l6 6 6-6"/></svg>
+            </div>
+          </a>
+
+          <a href="#" class="download-card">
+            <div class="download-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            </div>
+            <div class="download-card-body">
+              <div class="download-card-title">Fee Payment Policy</div>
+              <!-- [PLACEHOLDER -->
+              <div class="download-card-desc">Payment schedule &amp; methods accepted</div>
+            </div>
+            <div class="download-card-action" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 12l6 6 6-6"/></svg>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 10 — FAQs (Bucket C — new, .faq-accordion + new
+         guarded IIFE in index.js)
+    ============================================================ -->
+    <section class="admissions-faqs" id="faqs" aria-label="Frequently asked questions">
+      <div class="container">
+
+        <div class="u-header-block reveal">
+          <span class="u-eyebrow">Questions, Answered</span>
+          <h2 class="u-section-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <!-- [PLACEHOLDER — confirm exact answers with the school -->
+        <div class="faq-accordion reveal">
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1" id="faq-q-1">
+              Is boarding available, and from what age?
+              <svg class="faq-question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-q-1">
+              <div class="faq-answer-inner">
+                <p>Yes, boarding is available for our Junior and Senior Secondary students in a safe, well-supervised residential facility. Boarding eligibility by age will be confirmed during your inquiry.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-q-2">
+              What documents do I need to apply?
+              <svg class="faq-question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-q-2">
+              <div class="faq-answer-inner">
+                <p>Requirements vary slightly by division — see the Entry Requirements table above for a full breakdown. In general, you'll need a birth certificate, passport photographs, and your child's previous school records.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3" id="faq-q-3">
+              Is there an entrance examination?
+              <svg class="faq-question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-q-3">
+              <div class="faq-answer-inner">
+                <p>Yes, for Primary and above. Early Years admission is based on an informal, play-based observation rather than a formal exam. The assessment is age-appropriate and designed to understand your child's readiness, not to be a barrier.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4" id="faq-q-4">
+              Can my child transfer mid-session from another school?
+              <svg class="faq-question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-q-4">
+              <div class="faq-answer-inner">
+                <p>We accept transfer applications at every division, subject to space availability and term timing. Reach out to our Admissions Office to discuss your child's specific situation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5" id="faq-q-5">
+              Do you offer scholarships or fee assistance?
+              <svg class="faq-question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <!-- [PLACEHOLDER — confirm if scholarships exist before publishing this answer -->
+            <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-q-5">
+              <div class="faq-answer-inner">
+                <p>Please speak with our Admissions Office directly about scholarship and fee assistance options that may be available for your family.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-6" id="faq-q-6">
+              When does admissions intake open and close?
+              <svg class="faq-question-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <!-- [PLACEHOLDER — confirm exact term dates with the school -->
+            <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-q-6">
+              <div class="faq-answer-inner">
+                <p>Mountain Crest follows a term-based academic calendar, with admissions intake opening ahead of each term. We recommend applying early to secure a place for your preferred term.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 11 — ADMISSIONS OFFICE CONTACT CTA
+         (Bucket A — exact reuse of .admissions-cta verbatim from
+         index.html. Soft landing, not a second hard sell — the
+         actual Apply Now push already happened in Section 8.)
+    ============================================================ -->
+    <section class="admissions-cta" aria-labelledby="office-cta-heading">
+      <div class="container">
+        <div class="admissions-cta-inner reveal">
+
+          <span class="admissions-cta-eyebrow u-eyebrow u-eyebrow--muted">We're Here to Help</span>
+
+          <h2 class="admissions-cta-heading u-section-heading u-section-heading--on-dark" id="office-cta-heading">
+            Still Have Questions<br>About Admissions?
+          </h2>
+
+          <div class="admissions-cta-rule u-gold-rule" aria-hidden="true"></div>
+
+          <p class="admissions-cta-body">
+            Our Admissions Office is happy to walk you through divisions, fees,
+            or the assessment process — no question is too small.
+          </p>
+
+          <div class="admissions-cta-buttons">
+            <a href="tel:+2348000000000" class="btn-cta-primary">
+              Call the Admissions Office
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn-cta-ghost">
+              WhatsApp Us
+            </a>
+          </div>
+
+          <p class="admissions-cta-note">
+            Prefer email?
+            <a href="mailto:admissions@mountaincrestschools.ng">admissions@mountaincrestschools.ng</a>
+            <!-- REPLACE -->
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       SECTION 12 — FOOTER (Bucket A — exact reuse from index.html)
+       Internal links resolved for a sub-page, same convention as nav.
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- ── Column 1 — Brand ──────────────────────────────────── -->
+        <div class="footer-col">
+          <div class="footer-brand-logo">
+            <div class="footer-logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="13,4 22,20 4,20" fill="#1A4B6E" opacity="0.95"/>
+                <polygon points="7,20 13,11 17,16 13,20" fill="#1A4B6E" opacity="0.5"/>
+                <polygon points="13,4 16,10 10,10" fill="white" opacity="0.25"/>
+              </svg>
+            </div>
+            <div class="footer-logo-text">
+              <span class="footer-logo-name">Mountain Crest</span>
+              <span class="footer-logo-sub">Schools</span>
+            </div>
+          </div>
+
+          <p class="footer-tagline">"Excellence in Education, Character in Life"</p>
+
+          <p class="footer-mission">
+            A model primary and secondary school in Owerri, Imo State, delivering
+            dual Nigerian and Cambridge International education since 2010.
+            <!-- [REPLACE founding year if different] -->
+          </p>
+
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="footer-social-link" aria-label="Facebook"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5 3.66 9.13 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.45 2.91h-2.33V22c4.78-.81 8.44-4.94 8.44-9.94Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="YouTube"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12s0-3.2-.4-4.7c-.2-.8-.9-1.5-1.7-1.7C18.4 5.2 12 5.2 12 5.2s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 8.8 2 12 2 12s0 3.2.4 4.7c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.5.4-4.7.4-4.7Z"/>
+                <path d="M10 9.6v4.8l4.2-2.4Z" fill="#1A4B6E" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter / X"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.5 3h3l-6.6 7.6L21.5 21h-5.8l-4.5-6-5.2 6H2.9l7.1-8.1L2.2 3h5.9l4.1 5.5L17.5 3Zm-2 16h1.7L8.6 5h-1.8l8.7 14Z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><!-- [REPLACE href] -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18.1H5.7V9.7h2.6v8.4ZM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.1 9.5h-2.6v-4.1c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.5-.1.8v4h-2.6s.1-6.8 0-7.5h2.6v1.1c.3-.5 1-1.3 2.3-1.3 1.7 0 3 1.1 3 3.4v4.3Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- ── Column 2 — Quick Links ────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Quick Links</h3>
+          <nav aria-label="Footer navigation">
+            <div class="footer-links">
+              <a href="index.html"      class="footer-link">Home</a>
+              <a href="about.html"      class="footer-link">About Us</a>
+              <a href="academics.html"  class="footer-link">Academics</a>
+              <a href="admissions.html" class="footer-link">Admissions</a>
+              <a href="facilities.html" class="footer-link">Facilities</a>
+              <a href="news-events.html" class="footer-link">News &amp; Events</a>
+              <a href="contact.html"    class="footer-link">Contact Us</a>
+              <a href="careers.html"    class="footer-link">Careers</a>
+            </div>
+          </nav>
+        </div>
+
+        <!-- ── Column 3 — Contact ────────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Get in Touch</h3>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>
+              Mountain Crest Schools<br>
+              [Street Address], Owerri,<br>
+              Imo State, Nigeria
+              <!-- [REPLACE with real street address] -->
+            </span>
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92Z"/>
+            </svg>
+            <a href="tel:+2348000000000">+234 800 000 0000</a><!-- [REPLACE] -->
+          </div>
+
+          <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M22 6 12 13 2 6"/>
+            </svg>
+            <a href="mailto:info@mountaincrestschools.ng">info@mountaincrestschools.ng</a><!-- [REPLACE] -->
+          </div>
+
+          <a href="https://maps.google.com" class="footer-map-link" target="_blank" rel="noopener"><!-- [REPLACE] -->
+            View on Google Maps
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- ── Column 4 — Newsletter ─────────────────────────────── -->
+        <div class="footer-col">
+          <h3 class="footer-col-heading">Stay Informed</h3>
+          <p class="footer-newsletter-text">
+            Get the latest news, events and admissions updates delivered
+            straight to your inbox.
+          </p>
+
+          <form class="footer-newsletter-form" id="footer-newsletter-form" aria-label="Newsletter signup">
+            <input
+              type="email"
+              class="footer-newsletter-input"
+              id="footer-newsletter-email"
+              placeholder="Your email address"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="footer-newsletter-btn">Subscribe</button>
+          </form>
+
+          <div class="footer-newsletter-success" id="footer-newsletter-success">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2.5 7.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Thank you — you're subscribed!</span>
+          </div>
+
+          <p class="footer-newsletter-note">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
+        </div>
+
+      </div><!-- end .footer-grid -->
+    </div>
+
+    <!-- ── Bottom bar ────────────────────────────────────────────── -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">
+          © 2026 Mountain Crest Schools. All rights reserved.
+        </p>
+        <div class="footer-legal-links">
+          <a href="/privacy" class="footer-legal-link">Privacy Policy</a>
+          <a href="/terms"   class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="text/javascript" src="index.js"></script>
+
+</body>
+</html>

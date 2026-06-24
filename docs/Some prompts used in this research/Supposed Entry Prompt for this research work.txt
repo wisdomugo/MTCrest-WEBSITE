@@ -1,0 +1,10 @@
+"I am a junior full-stack web developer with hands-on experience in HTML, CSS, JavaScript (including DOM manipulation), React, and Node.js. I currently build non-complex web applications and I am aiming to grow into developing large-scale enterprise applications like ERPs.
+I want to start using AI-assisted coding tools to achieve the following goals:
+
+Build faster and more efficiently
+Learn easy steps and clear strategies for reading, studying, and deeply understanding AI-generated code
+Understand what is fully involved in AI-assisted coding as a practice
+Know the specific advantages that AI-assisted coding offers a developer at my level
+Grow my overall web development skills and expertise through the process of doing AI-assisted coding — not just use it as a shortcut, but as a learning accelerator
+
+Please give me a structured, beginner-friendly guide that covers all five goals above. Use practical examples where helpful, and format the response as a clear roadmap I can follow and revisit."
